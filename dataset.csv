@@ -1,0 +1,5001 @@
+HeartRate,SpO2,ECG,Target
+110,88,34,Heart Attack Risk
+49,90,38,Heart Attack Risk
+125,90,32,Heart Attack Risk
+138,88,36,Heart Attack Risk
+117,91,27,Heart Attack Risk
+79,97,2,Normal
+95,98,12,Normal
+88,96,1,Normal
+64,98,10,Normal
+72,95,1,Normal
+132,87,35,Heart Attack Risk
+50,85,28,Heart Attack Risk
+81,97,1,Normal
+65,95,3,Normal
+95,98,13,Normal
+129,89,31,Heart Attack Risk
+138,88,36,Heart Attack Risk
+67,97,13,Normal
+86,96,2,Normal
+91,95,2,Normal
+119,85,33,Heart Attack Risk
+99,97,5,Normal
+71,98,12,Normal
+54,89,38,Heart Attack Risk
+72,98,13,Normal
+138,91,23,Heart Attack Risk
+137,90,34,Heart Attack Risk
+92,98,13,Normal
+49,90,37,Heart Attack Risk
+49,90,29,Heart Attack Risk
+53,86,30,Heart Attack Risk
+51,85,34,Heart Attack Risk
+73,95,7,Normal
+125,85,39,Heart Attack Risk
+47,89,24,Heart Attack Risk
+67,99,6,Normal
+49,86,35,Heart Attack Risk
+70,96,7,Normal
+70,99,3,Normal
+67,97,11,Normal
+60,98,0,Normal
+46,88,31,Heart Attack Risk
+81,98,1,Normal
+61,99,1,Normal
+120,87,31,Heart Attack Risk
+54,85,28,Heart Attack Risk
+82,99,14,Normal
+79,97,11,Normal
+53,90,23,Heart Attack Risk
+86,95,11,Normal
+72,99,9,Normal
+91,97,1,Normal
+79,97,13,Normal
+48,90,39,Heart Attack Risk
+124,90,33,Heart Attack Risk
+120,87,36,Heart Attack Risk
+51,88,29,Heart Attack Risk
+66,95,10,Normal
+138,89,37,Heart Attack Risk
+75,98,5,Normal
+81,96,14,Normal
+122,86,22,Heart Attack Risk
+49,88,36,Heart Attack Risk
+133,90,25,Heart Attack Risk
+53,86,39,Heart Attack Risk
+119,87,33,Heart Attack Risk
+47,89,25,Heart Attack Risk
+48,87,20,Heart Attack Risk
+115,90,39,Heart Attack Risk
+67,98,7,Normal
+118,86,22,Heart Attack Risk
+87,96,12,Normal
+74,98,6,Normal
+62,98,7,Normal
+49,85,22,Heart Attack Risk
+117,90,33,Heart Attack Risk
+99,95,1,Normal
+45,89,39,Heart Attack Risk
+45,86,25,Heart Attack Risk
+113,87,29,Heart Attack Risk
+130,88,30,Heart Attack Risk
+80,99,1,Normal
+95,99,6,Normal
+137,91,33,Heart Attack Risk
+96,99,13,Normal
+54,85,21,Heart Attack Risk
+137,86,38,Heart Attack Risk
+47,88,39,Heart Attack Risk
+88,96,0,Normal
+61,95,2,Normal
+67,96,9,Normal
+64,95,3,Normal
+68,95,12,Normal
+137,88,35,Heart Attack Risk
+78,96,11,Normal
+83,97,12,Normal
+86,99,3,Normal
+66,99,10,Normal
+51,90,35,Heart Attack Risk
+131,89,27,Heart Attack Risk
+48,89,26,Heart Attack Risk
+60,97,2,Normal
+47,89,37,Heart Attack Risk
+123,85,22,Heart Attack Risk
+64,95,9,Normal
+94,98,12,Normal
+75,96,5,Normal
+129,88,34,Heart Attack Risk
+76,98,1,Normal
+54,89,23,Heart Attack Risk
+124,88,35,Heart Attack Risk
+81,96,11,Normal
+93,99,12,Normal
+69,95,3,Normal
+64,97,9,Normal
+71,95,9,Normal
+137,91,28,Heart Attack Risk
+95,96,6,Normal
+51,89,20,Heart Attack Risk
+54,85,34,Heart Attack Risk
+84,95,10,Normal
+114,91,29,Heart Attack Risk
+84,96,12,Normal
+49,89,37,Heart Attack Risk
+79,98,1,Normal
+65,98,11,Normal
+88,95,6,Normal
+80,99,11,Normal
+136,91,22,Heart Attack Risk
+50,88,23,Heart Attack Risk
+54,85,20,Heart Attack Risk
+99,98,1,Normal
+97,95,14,Normal
+111,86,23,Heart Attack Risk
+67,99,12,Normal
+129,88,25,Heart Attack Risk
+54,87,34,Heart Attack Risk
+93,95,4,Normal
+46,85,30,Heart Attack Risk
+48,85,33,Heart Attack Risk
+116,91,38,Heart Attack Risk
+124,89,30,Heart Attack Risk
+74,97,14,Normal
+90,99,8,Normal
+63,99,9,Normal
+95,98,3,Normal
+75,95,11,Normal
+95,98,13,Normal
+75,99,13,Normal
+69,97,13,Normal
+95,95,3,Normal
+133,85,34,Heart Attack Risk
+99,98,0,Normal
+119,88,27,Heart Attack Risk
+118,89,30,Heart Attack Risk
+49,85,35,Heart Attack Risk
+119,87,29,Heart Attack Risk
+136,86,21,Heart Attack Risk
+126,91,36,Heart Attack Risk
+51,87,27,Heart Attack Risk
+95,95,6,Normal
+135,88,33,Heart Attack Risk
+72,95,3,Normal
+85,95,9,Normal
+70,99,9,Normal
+49,91,27,Heart Attack Risk
+78,98,10,Normal
+82,96,7,Normal
+135,88,34,Heart Attack Risk
+45,91,26,Heart Attack Risk
+46,90,35,Heart Attack Risk
+96,96,9,Normal
+110,90,32,Heart Attack Risk
+61,99,5,Normal
+53,91,38,Heart Attack Risk
+80,95,8,Normal
+69,97,11,Normal
+88,99,10,Normal
+77,97,4,Normal
+76,99,4,Normal
+52,89,28,Heart Attack Risk
+76,96,6,Normal
+73,95,12,Normal
+45,89,39,Heart Attack Risk
+84,95,11,Normal
+68,95,10,Normal
+85,96,5,Normal
+45,90,39,Heart Attack Risk
+53,91,35,Heart Attack Risk
+51,90,22,Heart Attack Risk
+130,91,29,Heart Attack Risk
+72,96,12,Normal
+76,96,3,Normal
+110,91,24,Heart Attack Risk
+94,95,9,Normal
+47,86,27,Heart Attack Risk
+51,89,31,Heart Attack Risk
+69,96,5,Normal
+45,89,20,Heart Attack Risk
+119,89,30,Heart Attack Risk
+137,89,36,Heart Attack Risk
+80,97,9,Normal
+69,95,0,Normal
+75,99,14,Normal
+128,87,25,Heart Attack Risk
+117,85,32,Heart Attack Risk
+123,85,29,Heart Attack Risk
+52,91,36,Heart Attack Risk
+85,95,14,Normal
+49,87,30,Heart Attack Risk
+60,96,1,Normal
+122,90,31,Heart Attack Risk
+128,87,30,Heart Attack Risk
+67,97,0,Normal
+82,97,10,Normal
+64,96,5,Normal
+70,96,14,Normal
+54,89,30,Heart Attack Risk
+47,89,32,Heart Attack Risk
+91,97,3,Normal
+118,88,29,Heart Attack Risk
+68,99,0,Normal
+64,96,0,Normal
+124,85,27,Heart Attack Risk
+81,99,11,Normal
+93,97,3,Normal
+85,95,12,Normal
+63,98,11,Normal
+50,89,39,Heart Attack Risk
+48,87,32,Heart Attack Risk
+97,95,7,Normal
+52,88,33,Heart Attack Risk
+97,96,4,Normal
+76,99,9,Normal
+54,87,25,Heart Attack Risk
+77,96,14,Normal
+92,95,11,Normal
+121,85,24,Heart Attack Risk
+60,95,7,Normal
+139,91,30,Heart Attack Risk
+73,96,3,Normal
+77,96,12,Normal
+53,90,32,Heart Attack Risk
+47,85,39,Heart Attack Risk
+128,85,31,Heart Attack Risk
+92,95,5,Normal
+90,96,2,Normal
+96,99,14,Normal
+81,97,8,Normal
+54,89,30,Heart Attack Risk
+49,85,31,Heart Attack Risk
+126,91,33,Heart Attack Risk
+82,96,12,Normal
+88,98,3,Normal
+67,97,12,Normal
+116,86,35,Heart Attack Risk
+127,90,37,Heart Attack Risk
+89,95,6,Normal
+123,90,20,Heart Attack Risk
+71,99,10,Normal
+81,99,14,Normal
+65,96,11,Normal
+92,98,14,Normal
+112,89,30,Heart Attack Risk
+93,98,2,Normal
+76,98,4,Normal
+45,86,26,Heart Attack Risk
+76,96,6,Normal
+69,99,11,Normal
+51,87,31,Heart Attack Risk
+115,88,34,Heart Attack Risk
+82,99,2,Normal
+115,85,24,Heart Attack Risk
+93,97,11,Normal
+64,99,3,Normal
+71,99,6,Normal
+130,88,39,Heart Attack Risk
+51,89,23,Heart Attack Risk
+53,89,29,Heart Attack Risk
+77,95,12,Normal
+95,98,3,Normal
+136,89,27,Heart Attack Risk
+67,95,5,Normal
+52,87,36,Heart Attack Risk
+99,96,13,Normal
+135,88,32,Heart Attack Risk
+73,95,10,Normal
+87,97,14,Normal
+99,96,8,Normal
+46,87,28,Heart Attack Risk
+69,95,14,Normal
+74,99,13,Normal
+66,96,8,Normal
+84,99,8,Normal
+82,98,1,Normal
+85,97,7,Normal
+51,91,26,Heart Attack Risk
+92,97,2,Normal
+125,85,34,Heart Attack Risk
+48,85,31,Heart Attack Risk
+111,90,28,Heart Attack Risk
+50,87,25,Heart Attack Risk
+93,97,10,Normal
+128,85,28,Heart Attack Risk
+132,87,37,Heart Attack Risk
+47,86,35,Heart Attack Risk
+80,95,11,Normal
+94,95,7,Normal
+115,91,38,Heart Attack Risk
+126,87,26,Heart Attack Risk
+50,90,34,Heart Attack Risk
+66,95,0,Normal
+129,89,31,Heart Attack Risk
+48,89,29,Heart Attack Risk
+46,85,21,Heart Attack Risk
+65,96,12,Normal
+70,96,14,Normal
+61,95,4,Normal
+47,85,34,Heart Attack Risk
+68,96,10,Normal
+79,97,4,Normal
+117,90,25,Heart Attack Risk
+91,98,0,Normal
+123,87,25,Heart Attack Risk
+51,89,32,Heart Attack Risk
+61,98,5,Normal
+48,87,26,Heart Attack Risk
+49,90,38,Heart Attack Risk
+118,86,38,Heart Attack Risk
+110,86,29,Heart Attack Risk
+69,99,13,Normal
+74,97,4,Normal
+82,96,7,Normal
+132,90,22,Heart Attack Risk
+45,91,33,Heart Attack Risk
+127,90,27,Heart Attack Risk
+114,89,33,Heart Attack Risk
+85,99,0,Normal
+134,86,30,Heart Attack Risk
+48,86,31,Heart Attack Risk
+137,88,28,Heart Attack Risk
+65,98,7,Normal
+50,88,26,Heart Attack Risk
+49,86,26,Heart Attack Risk
+70,95,7,Normal
+47,88,33,Heart Attack Risk
+51,87,33,Heart Attack Risk
+98,95,5,Normal
+74,95,8,Normal
+75,95,14,Normal
+51,91,28,Heart Attack Risk
+72,96,1,Normal
+137,90,31,Heart Attack Risk
+77,98,14,Normal
+114,90,35,Heart Attack Risk
+111,85,34,Heart Attack Risk
+46,91,20,Heart Attack Risk
+97,99,6,Normal
+116,85,31,Heart Attack Risk
+125,91,32,Heart Attack Risk
+49,87,36,Heart Attack Risk
+65,97,11,Normal
+49,86,39,Heart Attack Risk
+66,98,9,Normal
+113,88,32,Heart Attack Risk
+133,86,28,Heart Attack Risk
+111,91,37,Heart Attack Risk
+126,91,27,Heart Attack Risk
+70,97,14,Normal
+51,89,34,Heart Attack Risk
+80,99,1,Normal
+50,88,39,Heart Attack Risk
+52,91,38,Heart Attack Risk
+119,89,23,Heart Attack Risk
+82,96,3,Normal
+128,91,29,Heart Attack Risk
+98,96,0,Normal
+80,99,3,Normal
+45,85,35,Heart Attack Risk
+96,99,2,Normal
+81,96,14,Normal
+61,95,4,Normal
+86,95,13,Normal
+71,95,0,Normal
+49,85,31,Heart Attack Risk
+77,99,11,Normal
+127,91,39,Heart Attack Risk
+47,91,36,Heart Attack Risk
+113,86,32,Heart Attack Risk
+138,89,38,Heart Attack Risk
+61,95,7,Normal
+85,98,0,Normal
+64,96,4,Normal
+70,98,9,Normal
+128,89,38,Heart Attack Risk
+81,98,7,Normal
+110,90,27,Heart Attack Risk
+68,95,4,Normal
+128,89,21,Heart Attack Risk
+137,85,28,Heart Attack Risk
+130,89,23,Heart Attack Risk
+89,98,7,Normal
+67,97,14,Normal
+126,89,34,Heart Attack Risk
+92,99,11,Normal
+88,98,5,Normal
+134,88,34,Heart Attack Risk
+94,96,13,Normal
+75,95,14,Normal
+48,90,24,Heart Attack Risk
+47,90,24,Heart Attack Risk
+83,97,4,Normal
+136,86,25,Heart Attack Risk
+69,97,12,Normal
+119,86,30,Heart Attack Risk
+123,91,24,Heart Attack Risk
+91,95,11,Normal
+133,88,35,Heart Attack Risk
+45,90,37,Heart Attack Risk
+97,98,6,Normal
+60,95,2,Normal
+95,98,9,Normal
+98,96,13,Normal
+112,87,33,Heart Attack Risk
+51,86,35,Heart Attack Risk
+94,99,10,Normal
+45,89,34,Heart Attack Risk
+73,98,4,Normal
+60,96,0,Normal
+67,97,2,Normal
+50,87,34,Heart Attack Risk
+71,98,14,Normal
+53,88,26,Heart Attack Risk
+139,89,39,Heart Attack Risk
+54,91,21,Heart Attack Risk
+82,97,9,Normal
+70,99,3,Normal
+52,91,21,Heart Attack Risk
+125,91,33,Heart Attack Risk
+69,99,4,Normal
+129,87,36,Heart Attack Risk
+127,88,29,Heart Attack Risk
+73,98,1,Normal
+51,86,36,Heart Attack Risk
+52,90,33,Heart Attack Risk
+128,88,20,Heart Attack Risk
+136,87,38,Heart Attack Risk
+73,95,8,Normal
+130,86,31,Heart Attack Risk
+45,90,36,Heart Attack Risk
+126,88,34,Heart Attack Risk
+73,96,6,Normal
+52,87,23,Heart Attack Risk
+130,85,25,Heart Attack Risk
+79,98,7,Normal
+92,98,12,Normal
+53,86,33,Heart Attack Risk
+130,90,22,Heart Attack Risk
+114,87,35,Heart Attack Risk
+78,95,14,Normal
+98,97,9,Normal
+51,85,34,Heart Attack Risk
+115,91,23,Heart Attack Risk
+80,98,0,Normal
+46,91,20,Heart Attack Risk
+78,95,0,Normal
+122,90,21,Heart Attack Risk
+124,88,28,Heart Attack Risk
+79,97,6,Normal
+98,97,7,Normal
+52,91,28,Heart Attack Risk
+46,89,25,Heart Attack Risk
+120,90,33,Heart Attack Risk
+70,95,6,Normal
+46,85,24,Heart Attack Risk
+73,96,13,Normal
+76,97,9,Normal
+121,90,38,Heart Attack Risk
+61,98,7,Normal
+114,86,20,Heart Attack Risk
+118,89,33,Heart Attack Risk
+95,97,12,Normal
+54,90,34,Heart Attack Risk
+51,87,24,Heart Attack Risk
+81,99,4,Normal
+60,95,5,Normal
+83,97,10,Normal
+48,87,33,Heart Attack Risk
+98,99,14,Normal
+87,95,7,Normal
+129,89,33,Heart Attack Risk
+52,91,28,Heart Attack Risk
+127,86,33,Heart Attack Risk
+51,89,20,Heart Attack Risk
+131,91,37,Heart Attack Risk
+49,87,38,Heart Attack Risk
+112,88,35,Heart Attack Risk
+45,87,37,Heart Attack Risk
+121,89,21,Heart Attack Risk
+52,86,30,Heart Attack Risk
+61,95,1,Normal
+72,96,13,Normal
+62,97,1,Normal
+62,99,7,Normal
+50,85,22,Heart Attack Risk
+86,96,13,Normal
+67,98,11,Normal
+47,87,32,Heart Attack Risk
+71,95,1,Normal
+48,87,31,Heart Attack Risk
+54,88,38,Heart Attack Risk
+82,96,0,Normal
+83,95,10,Normal
+66,96,10,Normal
+53,86,34,Heart Attack Risk
+73,99,13,Normal
+53,90,36,Heart Attack Risk
+75,95,11,Normal
+75,97,14,Normal
+91,95,13,Normal
+81,95,6,Normal
+76,99,1,Normal
+132,85,33,Heart Attack Risk
+97,97,10,Normal
+111,86,30,Heart Attack Risk
+52,88,38,Heart Attack Risk
+62,96,4,Normal
+82,99,5,Normal
+75,98,1,Normal
+53,90,27,Heart Attack Risk
+135,86,33,Heart Attack Risk
+50,89,24,Heart Attack Risk
+72,97,2,Normal
+81,97,13,Normal
+126,90,36,Heart Attack Risk
+72,97,3,Normal
+125,86,25,Heart Attack Risk
+60,95,12,Normal
+65,97,13,Normal
+53,87,39,Heart Attack Risk
+83,98,6,Normal
+93,98,14,Normal
+54,91,28,Heart Attack Risk
+82,97,12,Normal
+67,98,2,Normal
+89,98,11,Normal
+118,91,22,Heart Attack Risk
+135,87,28,Heart Attack Risk
+119,86,23,Heart Attack Risk
+96,95,1,Normal
+85,99,10,Normal
+139,89,27,Heart Attack Risk
+80,95,11,Normal
+45,86,37,Heart Attack Risk
+67,96,3,Normal
+63,99,8,Normal
+81,99,2,Normal
+69,99,3,Normal
+131,91,25,Heart Attack Risk
+52,89,39,Heart Attack Risk
+136,87,30,Heart Attack Risk
+99,97,9,Normal
+94,98,9,Normal
+63,98,12,Normal
+85,99,0,Normal
+54,86,26,Heart Attack Risk
+82,98,5,Normal
+65,98,3,Normal
+132,90,21,Heart Attack Risk
+48,85,39,Heart Attack Risk
+130,88,37,Heart Attack Risk
+119,86,30,Heart Attack Risk
+60,96,0,Normal
+53,88,31,Heart Attack Risk
+139,91,35,Heart Attack Risk
+75,97,4,Normal
+53,89,23,Heart Attack Risk
+118,87,20,Heart Attack Risk
+46,85,23,Heart Attack Risk
+46,85,32,Heart Attack Risk
+62,99,12,Normal
+110,86,21,Heart Attack Risk
+137,87,33,Heart Attack Risk
+116,87,21,Heart Attack Risk
+92,97,10,Normal
+85,99,9,Normal
+71,96,3,Normal
+136,86,39,Heart Attack Risk
+64,97,8,Normal
+46,87,28,Heart Attack Risk
+54,88,24,Heart Attack Risk
+131,88,21,Heart Attack Risk
+69,97,8,Normal
+82,97,6,Normal
+51,91,31,Heart Attack Risk
+134,90,39,Heart Attack Risk
+134,88,28,Heart Attack Risk
+54,85,30,Heart Attack Risk
+118,87,28,Heart Attack Risk
+91,96,5,Normal
+122,90,34,Heart Attack Risk
+137,91,25,Heart Attack Risk
+93,97,6,Normal
+45,87,24,Heart Attack Risk
+135,87,35,Heart Attack Risk
+74,99,9,Normal
+60,97,3,Normal
+121,89,37,Heart Attack Risk
+45,89,32,Heart Attack Risk
+45,88,25,Heart Attack Risk
+49,88,31,Heart Attack Risk
+47,87,24,Heart Attack Risk
+90,95,6,Normal
+53,86,33,Heart Attack Risk
+95,97,13,Normal
+89,95,12,Normal
+69,96,5,Normal
+74,98,7,Normal
+51,86,37,Heart Attack Risk
+86,95,1,Normal
+69,97,0,Normal
+48,90,27,Heart Attack Risk
+111,89,26,Heart Attack Risk
+90,97,0,Normal
+49,87,20,Heart Attack Risk
+114,89,27,Heart Attack Risk
+91,96,11,Normal
+49,91,25,Heart Attack Risk
+97,95,6,Normal
+53,90,27,Heart Attack Risk
+135,87,25,Heart Attack Risk
+116,90,25,Heart Attack Risk
+96,96,6,Normal
+115,88,32,Heart Attack Risk
+110,89,31,Heart Attack Risk
+137,91,37,Heart Attack Risk
+72,99,8,Normal
+46,88,39,Heart Attack Risk
+77,96,3,Normal
+71,97,13,Normal
+136,91,36,Heart Attack Risk
+110,89,31,Heart Attack Risk
+72,99,0,Normal
+53,89,35,Heart Attack Risk
+110,88,38,Heart Attack Risk
+82,98,5,Normal
+82,99,9,Normal
+64,97,2,Normal
+45,90,34,Heart Attack Risk
+139,85,36,Heart Attack Risk
+76,95,4,Normal
+54,89,23,Heart Attack Risk
+54,88,29,Heart Attack Risk
+50,89,20,Heart Attack Risk
+130,91,39,Heart Attack Risk
+85,96,13,Normal
+46,88,37,Heart Attack Risk
+96,99,3,Normal
+111,91,24,Heart Attack Risk
+74,96,14,Normal
+111,89,26,Heart Attack Risk
+114,88,21,Heart Attack Risk
+85,98,7,Normal
+50,88,38,Heart Attack Risk
+87,97,3,Normal
+95,96,4,Normal
+85,96,5,Normal
+111,85,34,Heart Attack Risk
+46,90,39,Heart Attack Risk
+46,85,25,Heart Attack Risk
+45,86,37,Heart Attack Risk
+67,97,12,Normal
+80,99,8,Normal
+91,98,4,Normal
+66,95,4,Normal
+49,91,26,Heart Attack Risk
+68,97,9,Normal
+88,97,0,Normal
+139,91,39,Heart Attack Risk
+113,91,39,Heart Attack Risk
+65,99,2,Normal
+123,91,28,Heart Attack Risk
+71,95,14,Normal
+49,90,35,Heart Attack Risk
+75,98,7,Normal
+115,87,29,Heart Attack Risk
+97,97,13,Normal
+82,99,7,Normal
+50,90,30,Heart Attack Risk
+90,99,9,Normal
+63,96,13,Normal
+89,98,2,Normal
+76,95,4,Normal
+96,97,11,Normal
+49,89,31,Heart Attack Risk
+113,87,33,Heart Attack Risk
+52,85,29,Heart Attack Risk
+93,95,13,Normal
+135,91,36,Heart Attack Risk
+126,86,25,Heart Attack Risk
+52,86,25,Heart Attack Risk
+66,99,8,Normal
+113,91,30,Heart Attack Risk
+64,96,6,Normal
+50,85,39,Heart Attack Risk
+49,87,35,Heart Attack Risk
+88,97,12,Normal
+136,87,26,Heart Attack Risk
+79,97,3,Normal
+73,95,4,Normal
+53,89,37,Heart Attack Risk
+135,90,33,Heart Attack Risk
+81,97,4,Normal
+70,95,13,Normal
+48,91,31,Heart Attack Risk
+128,91,37,Heart Attack Risk
+129,86,35,Heart Attack Risk
+52,89,35,Heart Attack Risk
+118,89,26,Heart Attack Risk
+48,91,31,Heart Attack Risk
+86,99,6,Normal
+91,97,5,Normal
+115,86,34,Heart Attack Risk
+88,95,2,Normal
+87,98,4,Normal
+128,88,29,Heart Attack Risk
+77,97,1,Normal
+91,96,10,Normal
+88,98,10,Normal
+67,97,14,Normal
+48,87,29,Heart Attack Risk
+128,91,36,Heart Attack Risk
+94,95,10,Normal
+126,88,32,Heart Attack Risk
+45,89,24,Heart Attack Risk
+84,98,9,Normal
+49,87,28,Heart Attack Risk
+132,86,32,Heart Attack Risk
+49,87,35,Heart Attack Risk
+97,99,4,Normal
+94,97,7,Normal
+71,96,12,Normal
+48,89,35,Heart Attack Risk
+45,90,30,Heart Attack Risk
+89,99,6,Normal
+86,98,10,Normal
+53,90,26,Heart Attack Risk
+49,90,21,Heart Attack Risk
+53,85,30,Heart Attack Risk
+62,95,11,Normal
+46,91,20,Heart Attack Risk
+54,85,24,Heart Attack Risk
+65,98,9,Normal
+51,85,35,Heart Attack Risk
+125,85,29,Heart Attack Risk
+61,95,12,Normal
+118,86,35,Heart Attack Risk
+74,95,3,Normal
+95,98,1,Normal
+75,97,6,Normal
+72,97,5,Normal
+137,87,35,Heart Attack Risk
+126,89,36,Heart Attack Risk
+48,88,20,Heart Attack Risk
+91,95,7,Normal
+92,95,10,Normal
+48,91,30,Heart Attack Risk
+139,90,34,Heart Attack Risk
+89,95,12,Normal
+50,87,23,Heart Attack Risk
+84,96,5,Normal
+76,96,7,Normal
+87,96,8,Normal
+92,99,12,Normal
+83,95,0,Normal
+68,99,14,Normal
+122,87,36,Heart Attack Risk
+47,91,36,Heart Attack Risk
+81,99,9,Normal
+63,95,0,Normal
+75,98,14,Normal
+87,95,5,Normal
+94,98,5,Normal
+53,91,28,Heart Attack Risk
+123,89,39,Heart Attack Risk
+117,85,29,Heart Attack Risk
+89,99,2,Normal
+60,98,2,Normal
+83,99,2,Normal
+50,88,29,Heart Attack Risk
+50,87,27,Heart Attack Risk
+78,99,4,Normal
+80,99,0,Normal
+131,89,28,Heart Attack Risk
+139,87,36,Heart Attack Risk
+45,90,35,Heart Attack Risk
+50,90,34,Heart Attack Risk
+46,85,27,Heart Attack Risk
+49,85,35,Heart Attack Risk
+134,86,30,Heart Attack Risk
+82,98,1,Normal
+54,91,32,Heart Attack Risk
+89,97,14,Normal
+138,88,25,Heart Attack Risk
+91,96,14,Normal
+99,99,12,Normal
+50,87,32,Heart Attack Risk
+77,99,0,Normal
+90,98,11,Normal
+134,85,22,Heart Attack Risk
+49,86,30,Heart Attack Risk
+72,97,10,Normal
+48,88,32,Heart Attack Risk
+95,97,13,Normal
+125,88,36,Heart Attack Risk
+47,89,39,Heart Attack Risk
+66,97,14,Normal
+123,85,37,Heart Attack Risk
+89,99,12,Normal
+60,96,6,Normal
+78,98,8,Normal
+49,89,29,Heart Attack Risk
+54,86,20,Heart Attack Risk
+45,87,20,Heart Attack Risk
+116,91,38,Heart Attack Risk
+128,86,36,Heart Attack Risk
+65,97,1,Normal
+97,95,12,Normal
+53,90,33,Heart Attack Risk
+49,89,37,Heart Attack Risk
+79,97,2,Normal
+114,85,25,Heart Attack Risk
+72,97,12,Normal
+48,86,24,Heart Attack Risk
+68,95,10,Normal
+49,90,30,Heart Attack Risk
+137,90,25,Heart Attack Risk
+92,96,4,Normal
+47,87,20,Heart Attack Risk
+130,87,39,Heart Attack Risk
+92,98,7,Normal
+67,99,2,Normal
+63,97,5,Normal
+88,98,12,Normal
+87,95,10,Normal
+85,99,4,Normal
+138,88,34,Heart Attack Risk
+60,95,4,Normal
+87,95,0,Normal
+86,98,4,Normal
+98,96,3,Normal
+54,90,28,Heart Attack Risk
+68,96,8,Normal
+48,91,25,Heart Attack Risk
+110,91,37,Heart Attack Risk
+68,98,6,Normal
+99,96,8,Normal
+54,91,27,Heart Attack Risk
+51,90,35,Heart Attack Risk
+49,88,37,Heart Attack Risk
+119,87,21,Heart Attack Risk
+135,89,37,Heart Attack Risk
+51,90,36,Heart Attack Risk
+79,97,8,Normal
+66,99,14,Normal
+85,98,1,Normal
+48,86,36,Heart Attack Risk
+128,85,24,Heart Attack Risk
+61,99,14,Normal
+98,97,12,Normal
+70,99,10,Normal
+111,88,30,Heart Attack Risk
+52,90,38,Heart Attack Risk
+123,88,27,Heart Attack Risk
+96,99,13,Normal
+77,96,5,Normal
+130,89,22,Heart Attack Risk
+129,87,29,Heart Attack Risk
+47,90,35,Heart Attack Risk
+110,85,26,Heart Attack Risk
+52,86,32,Heart Attack Risk
+51,89,30,Heart Attack Risk
+90,96,9,Normal
+53,86,23,Heart Attack Risk
+99,99,11,Normal
+96,98,1,Normal
+54,88,28,Heart Attack Risk
+132,89,23,Heart Attack Risk
+53,91,27,Heart Attack Risk
+85,99,11,Normal
+46,91,20,Heart Attack Risk
+131,91,32,Heart Attack Risk
+90,97,12,Normal
+92,98,5,Normal
+90,95,9,Normal
+73,98,11,Normal
+93,97,8,Normal
+54,91,37,Heart Attack Risk
+75,98,3,Normal
+130,86,21,Heart Attack Risk
+124,90,29,Heart Attack Risk
+88,99,0,Normal
+80,95,2,Normal
+87,96,13,Normal
+74,99,7,Normal
+98,95,11,Normal
+48,86,25,Heart Attack Risk
+74,95,11,Normal
+88,95,10,Normal
+81,98,11,Normal
+51,91,24,Heart Attack Risk
+49,88,31,Heart Attack Risk
+47,89,24,Heart Attack Risk
+89,97,3,Normal
+122,90,29,Heart Attack Risk
+50,85,29,Heart Attack Risk
+51,90,23,Heart Attack Risk
+47,89,28,Heart Attack Risk
+84,97,3,Normal
+47,86,37,Heart Attack Risk
+119,89,27,Heart Attack Risk
+98,97,10,Normal
+63,95,3,Normal
+76,97,8,Normal
+79,97,12,Normal
+98,99,12,Normal
+92,97,11,Normal
+132,90,39,Heart Attack Risk
+137,87,35,Heart Attack Risk
+120,87,36,Heart Attack Risk
+94,98,6,Normal
+76,95,2,Normal
+131,86,33,Heart Attack Risk
+52,85,39,Heart Attack Risk
+98,99,6,Normal
+72,98,9,Normal
+70,98,12,Normal
+84,99,11,Normal
+72,96,8,Normal
+53,90,39,Heart Attack Risk
+63,99,7,Normal
+45,89,39,Heart Attack Risk
+49,85,21,Heart Attack Risk
+86,96,14,Normal
+93,97,2,Normal
+111,85,32,Heart Attack Risk
+130,85,27,Heart Attack Risk
+80,95,6,Normal
+112,91,34,Heart Attack Risk
+52,88,29,Heart Attack Risk
+81,96,9,Normal
+99,98,10,Normal
+126,86,21,Heart Attack Risk
+128,85,39,Heart Attack Risk
+126,87,28,Heart Attack Risk
+60,95,6,Normal
+122,86,33,Heart Attack Risk
+68,98,1,Normal
+65,95,5,Normal
+87,97,13,Normal
+46,91,38,Heart Attack Risk
+53,88,25,Heart Attack Risk
+97,98,7,Normal
+50,86,37,Heart Attack Risk
+53,86,32,Heart Attack Risk
+124,90,31,Heart Attack Risk
+69,98,1,Normal
+92,98,10,Normal
+69,98,8,Normal
+82,97,14,Normal
+82,99,10,Normal
+98,96,8,Normal
+52,85,31,Heart Attack Risk
+47,87,31,Heart Attack Risk
+50,91,32,Heart Attack Risk
+98,99,9,Normal
+74,97,12,Normal
+52,89,29,Heart Attack Risk
+117,89,37,Heart Attack Risk
+71,95,1,Normal
+84,99,1,Normal
+97,96,12,Normal
+92,98,10,Normal
+71,98,3,Normal
+80,96,14,Normal
+138,88,25,Heart Attack Risk
+72,97,14,Normal
+47,90,36,Heart Attack Risk
+53,90,38,Heart Attack Risk
+69,95,3,Normal
+52,88,38,Heart Attack Risk
+76,95,7,Normal
+93,97,9,Normal
+52,85,28,Heart Attack Risk
+62,96,5,Normal
+51,91,24,Heart Attack Risk
+92,98,5,Normal
+96,99,4,Normal
+62,97,14,Normal
+92,97,4,Normal
+120,85,26,Heart Attack Risk
+99,99,10,Normal
+93,97,2,Normal
+130,86,20,Heart Attack Risk
+53,88,32,Heart Attack Risk
+96,97,4,Normal
+54,89,20,Heart Attack Risk
+48,88,26,Heart Attack Risk
+87,99,7,Normal
+62,99,13,Normal
+84,97,4,Normal
+80,97,7,Normal
+126,89,33,Heart Attack Risk
+99,95,12,Normal
+73,97,3,Normal
+48,89,37,Heart Attack Risk
+123,91,36,Heart Attack Risk
+49,91,25,Heart Attack Risk
+118,87,26,Heart Attack Risk
+50,88,23,Heart Attack Risk
+76,96,11,Normal
+86,98,2,Normal
+47,87,31,Heart Attack Risk
+85,95,1,Normal
+111,89,38,Heart Attack Risk
+47,87,23,Heart Attack Risk
+45,88,20,Heart Attack Risk
+53,89,20,Heart Attack Risk
+50,88,21,Heart Attack Risk
+115,88,26,Heart Attack Risk
+112,91,33,Heart Attack Risk
+51,86,27,Heart Attack Risk
+122,87,20,Heart Attack Risk
+61,98,6,Normal
+65,98,7,Normal
+48,91,33,Heart Attack Risk
+97,95,6,Normal
+76,97,4,Normal
+84,98,14,Normal
+131,87,36,Heart Attack Risk
+92,98,14,Normal
+86,97,8,Normal
+131,90,24,Heart Attack Risk
+115,86,28,Heart Attack Risk
+68,99,8,Normal
+96,95,4,Normal
+70,95,5,Normal
+110,91,38,Heart Attack Risk
+138,86,38,Heart Attack Risk
+45,89,29,Heart Attack Risk
+75,96,1,Normal
+112,86,36,Heart Attack Risk
+85,99,5,Normal
+73,97,1,Normal
+135,85,22,Heart Attack Risk
+84,96,11,Normal
+50,91,38,Heart Attack Risk
+50,87,24,Heart Attack Risk
+98,99,0,Normal
+125,90,35,Heart Attack Risk
+75,99,8,Normal
+54,86,22,Heart Attack Risk
+47,86,32,Heart Attack Risk
+77,95,2,Normal
+120,87,36,Heart Attack Risk
+73,97,9,Normal
+46,86,36,Heart Attack Risk
+91,98,1,Normal
+91,98,0,Normal
+46,86,36,Heart Attack Risk
+97,95,7,Normal
+92,99,1,Normal
+48,89,23,Heart Attack Risk
+52,85,22,Heart Attack Risk
+90,99,9,Normal
+74,96,9,Normal
+50,86,28,Heart Attack Risk
+70,97,14,Normal
+50,87,25,Heart Attack Risk
+127,88,27,Heart Attack Risk
+113,91,21,Heart Attack Risk
+49,86,28,Heart Attack Risk
+62,96,0,Normal
+62,99,4,Normal
+79,98,8,Normal
+125,91,38,Heart Attack Risk
+69,95,8,Normal
+84,99,11,Normal
+114,87,23,Heart Attack Risk
+50,89,26,Heart Attack Risk
+52,87,36,Heart Attack Risk
+70,98,2,Normal
+47,90,29,Heart Attack Risk
+72,95,1,Normal
+80,99,10,Normal
+53,90,25,Heart Attack Risk
+86,96,2,Normal
+80,96,2,Normal
+76,97,9,Normal
+54,85,35,Heart Attack Risk
+54,87,39,Heart Attack Risk
+131,86,25,Heart Attack Risk
+71,98,9,Normal
+112,89,39,Heart Attack Risk
+83,99,3,Normal
+50,89,39,Heart Attack Risk
+135,90,30,Heart Attack Risk
+98,98,7,Normal
+123,87,26,Heart Attack Risk
+51,86,36,Heart Attack Risk
+110,85,22,Heart Attack Risk
+60,99,12,Normal
+122,87,22,Heart Attack Risk
+54,85,34,Heart Attack Risk
+118,87,35,Heart Attack Risk
+84,99,12,Normal
+123,85,35,Heart Attack Risk
+129,91,26,Heart Attack Risk
+133,89,39,Heart Attack Risk
+113,89,23,Heart Attack Risk
+94,95,2,Normal
+51,91,39,Heart Attack Risk
+48,89,21,Heart Attack Risk
+60,95,2,Normal
+112,89,22,Heart Attack Risk
+139,87,35,Heart Attack Risk
+85,98,0,Normal
+82,96,9,Normal
+81,96,4,Normal
+111,85,38,Heart Attack Risk
+70,95,1,Normal
+122,85,25,Heart Attack Risk
+135,91,36,Heart Attack Risk
+131,88,37,Heart Attack Risk
+114,86,21,Heart Attack Risk
+48,90,20,Heart Attack Risk
+125,86,36,Heart Attack Risk
+136,89,31,Heart Attack Risk
+138,90,20,Heart Attack Risk
+90,95,13,Normal
+79,95,7,Normal
+67,98,6,Normal
+50,85,25,Heart Attack Risk
+98,96,2,Normal
+93,97,7,Normal
+97,99,5,Normal
+83,98,4,Normal
+110,88,38,Heart Attack Risk
+66,95,12,Normal
+127,88,28,Heart Attack Risk
+85,98,6,Normal
+78,99,10,Normal
+66,98,9,Normal
+123,85,21,Heart Attack Risk
+117,85,25,Heart Attack Risk
+49,85,39,Heart Attack Risk
+52,85,24,Heart Attack Risk
+65,95,6,Normal
+99,96,0,Normal
+49,85,25,Heart Attack Risk
+54,88,29,Heart Attack Risk
+74,95,6,Normal
+117,88,30,Heart Attack Risk
+86,95,10,Normal
+46,90,35,Heart Attack Risk
+114,85,22,Heart Attack Risk
+85,99,2,Normal
+48,85,35,Heart Attack Risk
+130,88,36,Heart Attack Risk
+114,87,28,Heart Attack Risk
+93,95,2,Normal
+54,85,26,Heart Attack Risk
+92,98,1,Normal
+48,87,29,Heart Attack Risk
+129,85,21,Heart Attack Risk
+78,99,6,Normal
+67,97,3,Normal
+97,99,12,Normal
+74,95,6,Normal
+97,97,4,Normal
+49,91,39,Heart Attack Risk
+48,85,32,Heart Attack Risk
+79,96,13,Normal
+54,90,37,Heart Attack Risk
+71,95,10,Normal
+93,98,4,Normal
+53,85,33,Heart Attack Risk
+125,91,20,Heart Attack Risk
+48,91,32,Heart Attack Risk
+82,99,4,Normal
+130,88,20,Heart Attack Risk
+52,87,37,Heart Attack Risk
+123,90,31,Heart Attack Risk
+65,97,14,Normal
+71,95,14,Normal
+88,97,9,Normal
+75,97,2,Normal
+91,97,11,Normal
+53,86,36,Heart Attack Risk
+125,88,36,Heart Attack Risk
+137,87,39,Heart Attack Risk
+45,90,38,Heart Attack Risk
+110,91,30,Heart Attack Risk
+71,96,12,Normal
+124,91,21,Heart Attack Risk
+83,95,7,Normal
+123,88,30,Heart Attack Risk
+93,99,7,Normal
+69,96,12,Normal
+117,90,29,Heart Attack Risk
+133,91,23,Heart Attack Risk
+86,97,14,Normal
+50,91,28,Heart Attack Risk
+122,86,32,Heart Attack Risk
+87,98,0,Normal
+64,95,2,Normal
+74,99,13,Normal
+86,95,1,Normal
+45,85,28,Heart Attack Risk
+87,99,5,Normal
+49,90,24,Heart Attack Risk
+61,95,2,Normal
+92,98,0,Normal
+130,90,32,Heart Attack Risk
+84,98,2,Normal
+98,97,9,Normal
+127,91,20,Heart Attack Risk
+47,86,31,Heart Attack Risk
+111,85,38,Heart Attack Risk
+92,97,1,Normal
+134,89,25,Heart Attack Risk
+76,97,12,Normal
+68,97,7,Normal
+111,87,36,Heart Attack Risk
+53,89,20,Heart Attack Risk
+91,97,13,Normal
+53,90,29,Heart Attack Risk
+71,99,13,Normal
+69,96,5,Normal
+54,88,34,Heart Attack Risk
+81,99,14,Normal
+94,95,2,Normal
+92,96,14,Normal
+123,91,26,Heart Attack Risk
+66,99,2,Normal
+71,95,13,Normal
+85,98,14,Normal
+75,99,3,Normal
+47,88,24,Heart Attack Risk
+124,91,28,Heart Attack Risk
+54,90,36,Heart Attack Risk
+90,98,11,Normal
+54,87,22,Heart Attack Risk
+139,88,38,Heart Attack Risk
+80,98,1,Normal
+52,87,20,Heart Attack Risk
+52,90,36,Heart Attack Risk
+131,85,32,Heart Attack Risk
+76,98,8,Normal
+119,88,35,Heart Attack Risk
+113,86,23,Heart Attack Risk
+81,99,2,Normal
+48,87,26,Heart Attack Risk
+90,97,12,Normal
+48,86,22,Heart Attack Risk
+127,91,33,Heart Attack Risk
+125,85,39,Heart Attack Risk
+46,87,22,Heart Attack Risk
+98,98,9,Normal
+120,87,38,Heart Attack Risk
+136,88,20,Heart Attack Risk
+87,97,14,Normal
+54,88,37,Heart Attack Risk
+95,95,0,Normal
+94,96,1,Normal
+88,98,1,Normal
+113,87,28,Heart Attack Risk
+138,85,34,Heart Attack Risk
+48,91,25,Heart Attack Risk
+48,85,22,Heart Attack Risk
+54,90,21,Heart Attack Risk
+81,95,12,Normal
+94,96,0,Normal
+63,95,14,Normal
+61,99,12,Normal
+133,87,29,Heart Attack Risk
+129,87,28,Heart Attack Risk
+86,96,2,Normal
+70,96,4,Normal
+52,89,31,Heart Attack Risk
+45,86,21,Heart Attack Risk
+50,88,27,Heart Attack Risk
+50,85,34,Heart Attack Risk
+88,97,1,Normal
+67,97,9,Normal
+72,97,0,Normal
+122,87,26,Heart Attack Risk
+80,99,1,Normal
+49,91,30,Heart Attack Risk
+62,98,0,Normal
+84,99,5,Normal
+68,96,12,Normal
+45,85,29,Heart Attack Risk
+135,86,38,Heart Attack Risk
+135,89,22,Heart Attack Risk
+47,90,25,Heart Attack Risk
+45,90,39,Heart Attack Risk
+65,96,7,Normal
+47,88,32,Heart Attack Risk
+93,96,2,Normal
+99,99,12,Normal
+98,99,0,Normal
+124,86,30,Heart Attack Risk
+96,97,14,Normal
+45,85,33,Heart Attack Risk
+92,96,3,Normal
+73,96,10,Normal
+110,91,21,Heart Attack Risk
+52,86,33,Heart Attack Risk
+133,89,34,Heart Attack Risk
+89,96,6,Normal
+52,86,39,Heart Attack Risk
+63,99,7,Normal
+83,98,9,Normal
+46,89,20,Heart Attack Risk
+87,99,14,Normal
+45,85,35,Heart Attack Risk
+123,88,37,Heart Attack Risk
+53,91,36,Heart Attack Risk
+51,89,36,Heart Attack Risk
+75,95,12,Normal
+93,95,10,Normal
+116,88,39,Heart Attack Risk
+52,86,20,Heart Attack Risk
+112,88,30,Heart Attack Risk
+54,88,28,Heart Attack Risk
+73,95,3,Normal
+60,96,14,Normal
+78,96,1,Normal
+47,90,28,Heart Attack Risk
+115,88,32,Heart Attack Risk
+95,99,8,Normal
+72,95,2,Normal
+46,90,24,Heart Attack Risk
+48,87,33,Heart Attack Risk
+46,85,34,Heart Attack Risk
+46,90,31,Heart Attack Risk
+79,96,5,Normal
+93,98,7,Normal
+63,97,12,Normal
+137,90,33,Heart Attack Risk
+87,96,11,Normal
+65,95,7,Normal
+68,99,5,Normal
+50,90,35,Heart Attack Risk
+52,91,31,Heart Attack Risk
+139,88,28,Heart Attack Risk
+98,96,4,Normal
+127,88,36,Heart Attack Risk
+84,95,7,Normal
+87,97,10,Normal
+52,85,36,Heart Attack Risk
+115,88,39,Heart Attack Risk
+137,86,34,Heart Attack Risk
+74,95,3,Normal
+69,99,6,Normal
+83,96,7,Normal
+91,95,8,Normal
+71,97,9,Normal
+83,99,2,Normal
+49,86,36,Heart Attack Risk
+113,85,22,Heart Attack Risk
+93,95,6,Normal
+70,97,4,Normal
+82,97,5,Normal
+125,85,26,Heart Attack Risk
+95,96,12,Normal
+50,89,27,Heart Attack Risk
+130,91,36,Heart Attack Risk
+138,85,21,Heart Attack Risk
+61,95,13,Normal
+118,90,27,Heart Attack Risk
+49,91,29,Heart Attack Risk
+92,96,7,Normal
+53,91,25,Heart Attack Risk
+129,89,27,Heart Attack Risk
+52,85,31,Heart Attack Risk
+46,86,30,Heart Attack Risk
+97,98,5,Normal
+124,86,39,Heart Attack Risk
+51,88,31,Heart Attack Risk
+127,87,26,Heart Attack Risk
+125,91,35,Heart Attack Risk
+54,91,29,Heart Attack Risk
+119,89,37,Heart Attack Risk
+96,97,6,Normal
+95,95,4,Normal
+90,97,4,Normal
+47,87,32,Heart Attack Risk
+83,98,6,Normal
+123,85,36,Heart Attack Risk
+51,89,32,Heart Attack Risk
+98,98,10,Normal
+47,88,25,Heart Attack Risk
+119,85,33,Heart Attack Risk
+52,90,35,Heart Attack Risk
+99,97,5,Normal
+47,91,31,Heart Attack Risk
+63,99,0,Normal
+46,87,26,Heart Attack Risk
+52,87,35,Heart Attack Risk
+63,96,0,Normal
+88,99,11,Normal
+66,99,7,Normal
+123,88,33,Heart Attack Risk
+130,87,39,Heart Attack Risk
+76,97,4,Normal
+65,99,7,Normal
+127,89,27,Heart Attack Risk
+95,97,8,Normal
+86,99,3,Normal
+92,96,8,Normal
+110,87,24,Heart Attack Risk
+48,91,28,Heart Attack Risk
+60,97,13,Normal
+83,96,3,Normal
+127,89,28,Heart Attack Risk
+87,99,14,Normal
+48,88,35,Heart Attack Risk
+51,91,33,Heart Attack Risk
+69,97,1,Normal
+110,86,34,Heart Attack Risk
+45,89,26,Heart Attack Risk
+50,88,31,Heart Attack Risk
+63,96,3,Normal
+49,88,37,Heart Attack Risk
+124,89,39,Heart Attack Risk
+120,90,35,Heart Attack Risk
+51,87,31,Heart Attack Risk
+88,99,11,Normal
+52,90,39,Heart Attack Risk
+82,97,5,Normal
+95,99,5,Normal
+112,85,20,Heart Attack Risk
+94,98,7,Normal
+117,88,38,Heart Attack Risk
+89,97,9,Normal
+129,85,20,Heart Attack Risk
+52,91,39,Heart Attack Risk
+46,88,29,Heart Attack Risk
+94,96,6,Normal
+92,97,11,Normal
+137,91,29,Heart Attack Risk
+90,99,7,Normal
+95,97,5,Normal
+112,91,28,Heart Attack Risk
+115,87,34,Heart Attack Risk
+46,91,29,Heart Attack Risk
+110,88,36,Heart Attack Risk
+69,96,2,Normal
+129,91,24,Heart Attack Risk
+54,90,27,Heart Attack Risk
+76,98,3,Normal
+68,98,3,Normal
+85,95,2,Normal
+66,99,0,Normal
+139,86,26,Heart Attack Risk
+77,99,3,Normal
+54,88,28,Heart Attack Risk
+77,97,6,Normal
+70,99,13,Normal
+46,91,34,Heart Attack Risk
+68,95,6,Normal
+52,89,21,Heart Attack Risk
+95,99,7,Normal
+85,95,11,Normal
+94,95,8,Normal
+91,97,9,Normal
+117,86,37,Heart Attack Risk
+47,86,34,Heart Attack Risk
+52,90,37,Heart Attack Risk
+88,98,3,Normal
+51,88,20,Heart Attack Risk
+88,96,9,Normal
+49,88,25,Heart Attack Risk
+95,99,5,Normal
+135,88,34,Heart Attack Risk
+74,97,0,Normal
+46,90,24,Heart Attack Risk
+121,85,38,Heart Attack Risk
+70,96,14,Normal
+94,98,8,Normal
+62,99,4,Normal
+51,85,36,Heart Attack Risk
+117,87,26,Heart Attack Risk
+50,85,32,Heart Attack Risk
+129,88,38,Heart Attack Risk
+54,88,20,Heart Attack Risk
+90,99,0,Normal
+47,91,28,Heart Attack Risk
+133,88,23,Heart Attack Risk
+47,90,31,Heart Attack Risk
+95,97,8,Normal
+47,90,36,Heart Attack Risk
+47,85,38,Heart Attack Risk
+64,96,0,Normal
+95,96,9,Normal
+47,90,28,Heart Attack Risk
+54,90,36,Heart Attack Risk
+95,99,4,Normal
+46,89,27,Heart Attack Risk
+46,90,35,Heart Attack Risk
+94,98,8,Normal
+62,97,5,Normal
+71,97,6,Normal
+51,87,31,Heart Attack Risk
+110,86,38,Heart Attack Risk
+85,95,3,Normal
+46,85,35,Heart Attack Risk
+128,91,36,Heart Attack Risk
+74,97,5,Normal
+138,91,25,Heart Attack Risk
+136,89,24,Heart Attack Risk
+47,91,20,Heart Attack Risk
+138,85,23,Heart Attack Risk
+88,98,4,Normal
+71,99,9,Normal
+96,96,2,Normal
+68,98,9,Normal
+82,97,5,Normal
+81,98,2,Normal
+111,86,32,Heart Attack Risk
+88,95,6,Normal
+128,88,21,Heart Attack Risk
+91,98,11,Normal
+134,91,26,Heart Attack Risk
+110,89,26,Heart Attack Risk
+125,89,22,Heart Attack Risk
+119,90,20,Heart Attack Risk
+74,97,9,Normal
+75,97,13,Normal
+74,97,10,Normal
+80,95,1,Normal
+95,97,0,Normal
+51,87,25,Heart Attack Risk
+51,86,28,Heart Attack Risk
+54,87,34,Heart Attack Risk
+88,96,12,Normal
+45,91,37,Heart Attack Risk
+128,88,38,Heart Attack Risk
+45,90,35,Heart Attack Risk
+49,88,34,Heart Attack Risk
+52,91,24,Heart Attack Risk
+135,87,26,Heart Attack Risk
+54,90,35,Heart Attack Risk
+96,98,12,Normal
+123,86,39,Heart Attack Risk
+68,99,7,Normal
+66,95,12,Normal
+129,91,24,Heart Attack Risk
+99,99,11,Normal
+96,96,12,Normal
+78,97,11,Normal
+76,96,9,Normal
+93,98,6,Normal
+51,85,39,Heart Attack Risk
+99,97,2,Normal
+89,96,1,Normal
+51,88,32,Heart Attack Risk
+47,86,35,Heart Attack Risk
+50,91,31,Heart Attack Risk
+54,88,39,Heart Attack Risk
+125,91,26,Heart Attack Risk
+50,89,31,Heart Attack Risk
+120,91,35,Heart Attack Risk
+81,97,7,Normal
+48,87,37,Heart Attack Risk
+52,85,35,Heart Attack Risk
+117,91,30,Heart Attack Risk
+138,85,24,Heart Attack Risk
+47,86,35,Heart Attack Risk
+45,85,37,Heart Attack Risk
+85,98,3,Normal
+70,95,0,Normal
+130,86,32,Heart Attack Risk
+62,99,7,Normal
+77,95,4,Normal
+62,97,3,Normal
+51,91,35,Heart Attack Risk
+83,96,8,Normal
+79,95,12,Normal
+63,96,8,Normal
+62,96,12,Normal
+122,85,21,Heart Attack Risk
+89,96,10,Normal
+112,85,33,Heart Attack Risk
+110,87,39,Heart Attack Risk
+113,90,22,Heart Attack Risk
+95,97,9,Normal
+129,89,36,Heart Attack Risk
+117,91,30,Heart Attack Risk
+48,85,23,Heart Attack Risk
+49,91,31,Heart Attack Risk
+87,99,1,Normal
+96,95,1,Normal
+71,98,5,Normal
+84,96,10,Normal
+93,97,1,Normal
+54,87,37,Heart Attack Risk
+65,98,1,Normal
+45,85,21,Heart Attack Risk
+48,91,21,Heart Attack Risk
+72,97,12,Normal
+61,97,9,Normal
+52,89,29,Heart Attack Risk
+111,90,27,Heart Attack Risk
+47,89,24,Heart Attack Risk
+78,99,11,Normal
+69,99,4,Normal
+94,99,10,Normal
+63,97,6,Normal
+81,98,3,Normal
+46,86,28,Heart Attack Risk
+135,90,38,Heart Attack Risk
+78,98,8,Normal
+113,90,36,Heart Attack Risk
+52,90,34,Heart Attack Risk
+81,99,10,Normal
+117,87,21,Heart Attack Risk
+115,87,32,Heart Attack Risk
+49,89,39,Heart Attack Risk
+94,95,5,Normal
+120,85,27,Heart Attack Risk
+117,91,30,Heart Attack Risk
+119,86,29,Heart Attack Risk
+94,96,11,Normal
+123,88,24,Heart Attack Risk
+76,99,13,Normal
+47,90,22,Heart Attack Risk
+82,99,10,Normal
+51,86,32,Heart Attack Risk
+45,86,31,Heart Attack Risk
+46,87,22,Heart Attack Risk
+76,97,1,Normal
+48,88,24,Heart Attack Risk
+47,88,25,Heart Attack Risk
+66,96,9,Normal
+80,95,3,Normal
+135,89,33,Heart Attack Risk
+116,86,32,Heart Attack Risk
+46,87,38,Heart Attack Risk
+45,85,33,Heart Attack Risk
+139,87,31,Heart Attack Risk
+111,89,20,Heart Attack Risk
+91,96,13,Normal
+87,98,14,Normal
+48,86,34,Heart Attack Risk
+98,98,14,Normal
+87,99,12,Normal
+63,97,0,Normal
+96,97,11,Normal
+98,98,12,Normal
+45,91,39,Heart Attack Risk
+64,99,12,Normal
+131,89,20,Heart Attack Risk
+45,87,39,Heart Attack Risk
+82,98,13,Normal
+80,95,10,Normal
+92,99,5,Normal
+74,99,12,Normal
+49,90,29,Heart Attack Risk
+83,99,8,Normal
+79,96,7,Normal
+113,91,29,Heart Attack Risk
+96,99,4,Normal
+87,99,6,Normal
+48,86,27,Heart Attack Risk
+52,91,37,Heart Attack Risk
+133,89,25,Heart Attack Risk
+45,91,24,Heart Attack Risk
+46,85,30,Heart Attack Risk
+49,90,32,Heart Attack Risk
+60,97,11,Normal
+98,96,9,Normal
+49,91,20,Heart Attack Risk
+62,96,7,Normal
+87,98,12,Normal
+76,95,10,Normal
+114,87,33,Heart Attack Risk
+51,91,29,Heart Attack Risk
+50,88,25,Heart Attack Risk
+49,85,32,Heart Attack Risk
+122,87,26,Heart Attack Risk
+97,95,9,Normal
+91,99,3,Normal
+93,96,12,Normal
+70,96,13,Normal
+88,98,12,Normal
+125,85,32,Heart Attack Risk
+95,99,13,Normal
+91,98,14,Normal
+53,91,20,Heart Attack Risk
+94,98,13,Normal
+45,90,37,Heart Attack Risk
+75,98,3,Normal
+65,97,11,Normal
+83,96,7,Normal
+62,96,8,Normal
+112,89,39,Heart Attack Risk
+116,89,21,Heart Attack Risk
+52,87,20,Heart Attack Risk
+82,95,0,Normal
+112,89,38,Heart Attack Risk
+99,97,6,Normal
+91,98,8,Normal
+85,98,7,Normal
+50,88,38,Heart Attack Risk
+78,99,1,Normal
+96,99,7,Normal
+94,99,5,Normal
+60,98,4,Normal
+117,89,33,Heart Attack Risk
+75,99,10,Normal
+89,95,7,Normal
+62,96,2,Normal
+120,85,38,Heart Attack Risk
+72,99,5,Normal
+117,86,36,Heart Attack Risk
+97,96,13,Normal
+52,87,33,Heart Attack Risk
+135,85,34,Heart Attack Risk
+68,96,4,Normal
+72,99,9,Normal
+77,97,14,Normal
+88,97,10,Normal
+124,88,22,Heart Attack Risk
+121,89,21,Heart Attack Risk
+138,87,24,Heart Attack Risk
+53,88,36,Heart Attack Risk
+46,88,26,Heart Attack Risk
+134,88,35,Heart Attack Risk
+70,96,13,Normal
+123,91,29,Heart Attack Risk
+115,87,20,Heart Attack Risk
+51,89,27,Heart Attack Risk
+48,87,37,Heart Attack Risk
+48,89,28,Heart Attack Risk
+48,88,38,Heart Attack Risk
+137,86,23,Heart Attack Risk
+54,91,28,Heart Attack Risk
+126,85,37,Heart Attack Risk
+50,86,33,Heart Attack Risk
+50,90,26,Heart Attack Risk
+89,96,13,Normal
+46,85,39,Heart Attack Risk
+123,87,35,Heart Attack Risk
+115,88,20,Heart Attack Risk
+135,90,26,Heart Attack Risk
+118,86,28,Heart Attack Risk
+50,85,34,Heart Attack Risk
+88,97,2,Normal
+120,88,29,Heart Attack Risk
+119,90,38,Heart Attack Risk
+99,98,14,Normal
+86,98,0,Normal
+50,87,27,Heart Attack Risk
+130,90,23,Heart Attack Risk
+61,99,6,Normal
+91,95,3,Normal
+71,97,14,Normal
+84,98,4,Normal
+131,89,27,Heart Attack Risk
+116,91,31,Heart Attack Risk
+50,85,36,Heart Attack Risk
+131,89,34,Heart Attack Risk
+65,97,4,Normal
+74,95,6,Normal
+49,87,27,Heart Attack Risk
+53,91,22,Heart Attack Risk
+113,87,21,Heart Attack Risk
+79,98,6,Normal
+53,90,30,Heart Attack Risk
+77,96,0,Normal
+126,91,26,Heart Attack Risk
+81,97,14,Normal
+93,95,9,Normal
+47,88,29,Heart Attack Risk
+46,90,35,Heart Attack Risk
+64,95,14,Normal
+52,87,31,Heart Attack Risk
+98,95,2,Normal
+99,96,10,Normal
+112,87,28,Heart Attack Risk
+71,98,12,Normal
+79,99,7,Normal
+47,87,30,Heart Attack Risk
+124,91,35,Heart Attack Risk
+50,88,32,Heart Attack Risk
+96,97,2,Normal
+117,85,38,Heart Attack Risk
+120,88,37,Heart Attack Risk
+95,98,0,Normal
+78,96,8,Normal
+133,91,34,Heart Attack Risk
+62,97,11,Normal
+78,95,5,Normal
+92,97,7,Normal
+84,98,5,Normal
+50,91,25,Heart Attack Risk
+113,86,32,Heart Attack Risk
+119,90,33,Heart Attack Risk
+128,87,26,Heart Attack Risk
+68,98,14,Normal
+125,87,31,Heart Attack Risk
+53,90,33,Heart Attack Risk
+96,98,9,Normal
+94,97,6,Normal
+46,90,33,Heart Attack Risk
+86,98,6,Normal
+111,89,25,Heart Attack Risk
+46,85,25,Heart Attack Risk
+125,89,31,Heart Attack Risk
+64,97,0,Normal
+86,99,6,Normal
+48,87,33,Heart Attack Risk
+66,99,10,Normal
+46,88,27,Heart Attack Risk
+132,91,34,Heart Attack Risk
+65,97,12,Normal
+47,86,26,Heart Attack Risk
+79,98,11,Normal
+73,99,11,Normal
+89,96,6,Normal
+45,91,36,Heart Attack Risk
+75,99,10,Normal
+65,95,9,Normal
+47,85,38,Heart Attack Risk
+123,87,39,Heart Attack Risk
+126,85,36,Heart Attack Risk
+50,91,26,Heart Attack Risk
+120,85,31,Heart Attack Risk
+122,90,28,Heart Attack Risk
+84,99,14,Normal
+112,86,28,Heart Attack Risk
+48,87,23,Heart Attack Risk
+65,96,8,Normal
+47,88,30,Heart Attack Risk
+75,98,13,Normal
+133,89,30,Heart Attack Risk
+65,99,7,Normal
+128,85,33,Heart Attack Risk
+83,98,14,Normal
+54,87,22,Heart Attack Risk
+63,97,5,Normal
+70,98,9,Normal
+77,97,10,Normal
+135,85,25,Heart Attack Risk
+47,86,33,Heart Attack Risk
+89,97,8,Normal
+50,87,23,Heart Attack Risk
+49,86,30,Heart Attack Risk
+60,95,8,Normal
+131,86,35,Heart Attack Risk
+61,95,9,Normal
+70,98,7,Normal
+45,88,27,Heart Attack Risk
+78,96,0,Normal
+133,91,31,Heart Attack Risk
+52,91,38,Heart Attack Risk
+75,97,8,Normal
+77,96,1,Normal
+76,96,7,Normal
+120,85,32,Heart Attack Risk
+45,85,29,Heart Attack Risk
+136,91,24,Heart Attack Risk
+73,95,4,Normal
+138,87,24,Heart Attack Risk
+75,99,9,Normal
+76,95,0,Normal
+111,87,27,Heart Attack Risk
+65,99,1,Normal
+88,98,12,Normal
+45,89,21,Heart Attack Risk
+113,86,31,Heart Attack Risk
+50,87,26,Heart Attack Risk
+51,89,34,Heart Attack Risk
+75,98,5,Normal
+80,95,11,Normal
+51,88,28,Heart Attack Risk
+83,97,7,Normal
+132,89,37,Heart Attack Risk
+96,98,11,Normal
+45,86,28,Heart Attack Risk
+119,89,23,Heart Attack Risk
+127,85,23,Heart Attack Risk
+127,86,38,Heart Attack Risk
+46,91,32,Heart Attack Risk
+53,91,26,Heart Attack Risk
+70,97,1,Normal
+54,87,31,Heart Attack Risk
+45,85,30,Heart Attack Risk
+54,91,32,Heart Attack Risk
+124,85,33,Heart Attack Risk
+116,86,33,Heart Attack Risk
+66,98,9,Normal
+79,98,6,Normal
+77,95,13,Normal
+46,89,23,Heart Attack Risk
+78,98,3,Normal
+60,99,14,Normal
+61,95,1,Normal
+77,98,1,Normal
+84,95,3,Normal
+47,87,30,Heart Attack Risk
+53,88,32,Heart Attack Risk
+92,96,4,Normal
+50,85,31,Heart Attack Risk
+68,98,3,Normal
+126,89,32,Heart Attack Risk
+88,97,6,Normal
+48,89,38,Heart Attack Risk
+81,98,9,Normal
+75,99,13,Normal
+76,95,12,Normal
+79,96,10,Normal
+97,96,5,Normal
+76,99,3,Normal
+116,89,24,Heart Attack Risk
+132,86,39,Heart Attack Risk
+63,99,6,Normal
+49,85,23,Heart Attack Risk
+54,87,31,Heart Attack Risk
+47,86,24,Heart Attack Risk
+75,95,2,Normal
+50,89,21,Heart Attack Risk
+53,85,28,Heart Attack Risk
+69,97,2,Normal
+129,91,20,Heart Attack Risk
+84,95,5,Normal
+78,97,9,Normal
+76,96,6,Normal
+83,99,8,Normal
+134,88,37,Heart Attack Risk
+71,95,13,Normal
+48,87,22,Heart Attack Risk
+127,91,21,Heart Attack Risk
+98,95,4,Normal
+50,90,35,Heart Attack Risk
+81,97,11,Normal
+76,96,13,Normal
+111,88,27,Heart Attack Risk
+53,88,29,Heart Attack Risk
+50,85,35,Heart Attack Risk
+64,97,1,Normal
+119,86,23,Heart Attack Risk
+65,96,3,Normal
+73,98,11,Normal
+90,95,6,Normal
+81,97,2,Normal
+54,89,22,Heart Attack Risk
+60,97,9,Normal
+81,95,3,Normal
+88,99,0,Normal
+98,96,8,Normal
+110,86,23,Heart Attack Risk
+112,87,34,Heart Attack Risk
+78,95,11,Normal
+47,89,37,Heart Attack Risk
+96,97,6,Normal
+87,95,7,Normal
+115,90,39,Heart Attack Risk
+138,87,30,Heart Attack Risk
+93,98,9,Normal
+89,97,2,Normal
+66,98,0,Normal
+98,95,6,Normal
+46,91,22,Heart Attack Risk
+54,85,25,Heart Attack Risk
+73,98,0,Normal
+125,86,35,Heart Attack Risk
+53,87,32,Heart Attack Risk
+86,95,4,Normal
+79,97,1,Normal
+73,97,1,Normal
+92,98,14,Normal
+54,90,20,Heart Attack Risk
+99,99,14,Normal
+83,98,11,Normal
+72,98,8,Normal
+118,89,21,Heart Attack Risk
+45,87,23,Heart Attack Risk
+110,88,38,Heart Attack Risk
+124,91,36,Heart Attack Risk
+88,96,12,Normal
+113,91,32,Heart Attack Risk
+86,95,5,Normal
+73,99,3,Normal
+54,85,25,Heart Attack Risk
+75,95,5,Normal
+69,99,1,Normal
+64,98,10,Normal
+50,85,21,Heart Attack Risk
+130,91,22,Heart Attack Risk
+52,87,22,Heart Attack Risk
+74,99,12,Normal
+74,96,9,Normal
+47,89,29,Heart Attack Risk
+129,85,30,Heart Attack Risk
+52,87,34,Heart Attack Risk
+115,89,28,Heart Attack Risk
+77,96,10,Normal
+110,88,37,Heart Attack Risk
+128,85,33,Heart Attack Risk
+75,96,1,Normal
+72,95,6,Normal
+61,98,4,Normal
+135,91,25,Heart Attack Risk
+48,90,30,Heart Attack Risk
+51,91,26,Heart Attack Risk
+136,87,24,Heart Attack Risk
+126,89,24,Heart Attack Risk
+61,99,8,Normal
+93,99,7,Normal
+74,97,6,Normal
+67,99,5,Normal
+48,91,38,Heart Attack Risk
+47,87,38,Heart Attack Risk
+124,89,29,Heart Attack Risk
+86,99,8,Normal
+64,98,3,Normal
+46,89,30,Heart Attack Risk
+79,98,12,Normal
+136,87,25,Heart Attack Risk
+120,87,36,Heart Attack Risk
+114,89,37,Heart Attack Risk
+67,95,9,Normal
+78,98,11,Normal
+81,95,3,Normal
+76,97,2,Normal
+78,98,14,Normal
+79,95,0,Normal
+135,91,32,Heart Attack Risk
+117,86,26,Heart Attack Risk
+50,90,39,Heart Attack Risk
+96,99,5,Normal
+94,96,14,Normal
+48,90,20,Heart Attack Risk
+48,85,36,Heart Attack Risk
+88,95,6,Normal
+88,97,13,Normal
+46,90,29,Heart Attack Risk
+75,97,10,Normal
+121,87,27,Heart Attack Risk
+76,99,11,Normal
+66,96,8,Normal
+65,95,10,Normal
+97,99,9,Normal
+132,90,34,Heart Attack Risk
+79,98,2,Normal
+74,95,4,Normal
+84,96,2,Normal
+45,90,31,Heart Attack Risk
+54,87,38,Heart Attack Risk
+52,89,28,Heart Attack Risk
+126,86,33,Heart Attack Risk
+54,87,34,Heart Attack Risk
+61,97,8,Normal
+118,86,27,Heart Attack Risk
+50,86,28,Heart Attack Risk
+72,96,2,Normal
+52,89,22,Heart Attack Risk
+68,98,12,Normal
+115,89,23,Heart Attack Risk
+65,99,8,Normal
+62,97,0,Normal
+90,96,1,Normal
+112,91,24,Heart Attack Risk
+118,87,39,Heart Attack Risk
+122,87,29,Heart Attack Risk
+72,99,1,Normal
+127,89,23,Heart Attack Risk
+80,97,14,Normal
+139,90,20,Heart Attack Risk
+71,95,12,Normal
+128,86,36,Heart Attack Risk
+124,86,27,Heart Attack Risk
+137,88,24,Heart Attack Risk
+60,96,7,Normal
+80,96,4,Normal
+82,95,14,Normal
+81,96,10,Normal
+50,85,23,Heart Attack Risk
+73,98,5,Normal
+53,89,27,Heart Attack Risk
+88,99,6,Normal
+77,95,8,Normal
+88,97,8,Normal
+120,90,25,Heart Attack Risk
+85,95,11,Normal
+121,86,36,Heart Attack Risk
+69,95,4,Normal
+91,97,6,Normal
+50,88,24,Heart Attack Risk
+72,97,14,Normal
+68,95,3,Normal
+50,87,31,Heart Attack Risk
+82,96,11,Normal
+61,95,11,Normal
+85,98,0,Normal
+65,97,7,Normal
+123,89,23,Heart Attack Risk
+51,89,37,Heart Attack Risk
+91,95,3,Normal
+71,99,4,Normal
+46,91,25,Heart Attack Risk
+77,95,9,Normal
+91,97,3,Normal
+81,99,12,Normal
+62,98,9,Normal
+130,91,24,Heart Attack Risk
+116,86,20,Heart Attack Risk
+53,85,26,Heart Attack Risk
+70,98,13,Normal
+49,88,37,Heart Attack Risk
+50,89,37,Heart Attack Risk
+93,97,8,Normal
+97,96,9,Normal
+63,96,9,Normal
+130,90,26,Heart Attack Risk
+115,90,22,Heart Attack Risk
+118,91,31,Heart Attack Risk
+85,95,9,Normal
+81,95,7,Normal
+49,90,22,Heart Attack Risk
+72,98,5,Normal
+93,95,5,Normal
+70,96,9,Normal
+97,99,10,Normal
+135,88,38,Heart Attack Risk
+126,91,26,Heart Attack Risk
+138,89,34,Heart Attack Risk
+136,88,20,Heart Attack Risk
+70,98,5,Normal
+116,89,37,Heart Attack Risk
+50,89,37,Heart Attack Risk
+94,96,4,Normal
+97,96,2,Normal
+117,87,37,Heart Attack Risk
+76,99,5,Normal
+128,85,36,Heart Attack Risk
+78,97,4,Normal
+133,86,27,Heart Attack Risk
+119,88,24,Heart Attack Risk
+52,88,26,Heart Attack Risk
+113,88,25,Heart Attack Risk
+68,95,5,Normal
+85,96,5,Normal
+74,96,7,Normal
+82,99,1,Normal
+50,91,35,Heart Attack Risk
+62,95,11,Normal
+86,96,14,Normal
+113,89,20,Heart Attack Risk
+128,85,29,Heart Attack Risk
+135,89,33,Heart Attack Risk
+66,96,8,Normal
+85,97,9,Normal
+96,99,9,Normal
+74,97,14,Normal
+83,98,12,Normal
+124,89,20,Heart Attack Risk
+64,99,6,Normal
+53,91,20,Heart Attack Risk
+125,88,23,Heart Attack Risk
+74,99,9,Normal
+80,95,11,Normal
+97,99,7,Normal
+47,90,35,Heart Attack Risk
+90,97,5,Normal
+50,88,39,Heart Attack Risk
+133,90,33,Heart Attack Risk
+71,95,9,Normal
+61,99,7,Normal
+68,95,0,Normal
+131,85,28,Heart Attack Risk
+53,89,26,Heart Attack Risk
+124,91,29,Heart Attack Risk
+92,95,3,Normal
+64,99,14,Normal
+45,89,38,Heart Attack Risk
+74,99,0,Normal
+87,95,2,Normal
+60,99,0,Normal
+67,99,13,Normal
+48,91,22,Heart Attack Risk
+54,90,29,Heart Attack Risk
+121,86,28,Heart Attack Risk
+80,96,12,Normal
+86,95,3,Normal
+52,89,32,Heart Attack Risk
+138,87,37,Heart Attack Risk
+52,87,36,Heart Attack Risk
+116,86,35,Heart Attack Risk
+116,91,38,Heart Attack Risk
+125,88,32,Heart Attack Risk
+62,95,14,Normal
+49,91,32,Heart Attack Risk
+49,86,30,Heart Attack Risk
+80,96,11,Normal
+128,91,23,Heart Attack Risk
+77,99,8,Normal
+76,97,11,Normal
+80,98,14,Normal
+73,96,2,Normal
+98,97,8,Normal
+95,99,3,Normal
+54,87,39,Heart Attack Risk
+53,91,26,Heart Attack Risk
+99,96,6,Normal
+114,86,31,Heart Attack Risk
+94,99,5,Normal
+97,97,5,Normal
+122,91,33,Heart Attack Risk
+61,96,14,Normal
+93,98,4,Normal
+46,85,32,Heart Attack Risk
+73,97,7,Normal
+112,89,26,Heart Attack Risk
+52,85,28,Heart Attack Risk
+78,95,3,Normal
+130,86,22,Heart Attack Risk
+45,85,37,Heart Attack Risk
+111,88,20,Heart Attack Risk
+51,89,22,Heart Attack Risk
+110,89,20,Heart Attack Risk
+132,86,36,Heart Attack Risk
+119,88,22,Heart Attack Risk
+52,88,25,Heart Attack Risk
+89,96,1,Normal
+77,97,2,Normal
+98,96,13,Normal
+117,87,38,Heart Attack Risk
+132,87,20,Heart Attack Risk
+80,98,6,Normal
+46,85,33,Heart Attack Risk
+131,86,34,Heart Attack Risk
+50,90,29,Heart Attack Risk
+121,89,31,Heart Attack Risk
+116,87,32,Heart Attack Risk
+63,98,5,Normal
+65,96,1,Normal
+70,98,1,Normal
+54,85,27,Heart Attack Risk
+134,87,28,Heart Attack Risk
+85,95,10,Normal
+71,98,11,Normal
+83,96,14,Normal
+88,95,12,Normal
+134,87,29,Heart Attack Risk
+63,98,12,Normal
+83,99,2,Normal
+45,87,20,Heart Attack Risk
+86,99,14,Normal
+81,95,4,Normal
+136,87,39,Heart Attack Risk
+92,95,10,Normal
+91,98,6,Normal
+90,95,13,Normal
+64,98,8,Normal
+63,95,1,Normal
+52,90,20,Heart Attack Risk
+48,89,27,Heart Attack Risk
+130,88,35,Heart Attack Risk
+53,88,32,Heart Attack Risk
+93,97,9,Normal
+66,97,9,Normal
+97,96,3,Normal
+68,99,11,Normal
+52,87,39,Heart Attack Risk
+76,97,2,Normal
+87,97,4,Normal
+94,97,11,Normal
+91,97,7,Normal
+45,87,34,Heart Attack Risk
+127,85,35,Heart Attack Risk
+114,88,23,Heart Attack Risk
+45,91,34,Heart Attack Risk
+52,86,35,Heart Attack Risk
+96,98,13,Normal
+110,87,28,Heart Attack Risk
+81,97,4,Normal
+89,99,13,Normal
+63,99,7,Normal
+60,99,8,Normal
+125,85,32,Heart Attack Risk
+88,97,3,Normal
+119,86,28,Heart Attack Risk
+119,87,27,Heart Attack Risk
+135,88,20,Heart Attack Risk
+83,95,4,Normal
+94,97,10,Normal
+46,86,33,Heart Attack Risk
+48,88,31,Heart Attack Risk
+71,96,12,Normal
+87,96,13,Normal
+81,95,12,Normal
+48,90,24,Heart Attack Risk
+90,99,14,Normal
+71,96,0,Normal
+125,89,21,Heart Attack Risk
+81,96,6,Normal
+66,99,1,Normal
+71,95,9,Normal
+68,98,13,Normal
+70,96,7,Normal
+129,85,35,Heart Attack Risk
+111,91,27,Heart Attack Risk
+116,89,28,Heart Attack Risk
+126,89,37,Heart Attack Risk
+51,90,32,Heart Attack Risk
+50,85,24,Heart Attack Risk
+91,98,13,Normal
+89,96,10,Normal
+62,96,7,Normal
+130,91,36,Heart Attack Risk
+128,91,20,Heart Attack Risk
+89,99,1,Normal
+45,91,37,Heart Attack Risk
+93,97,7,Normal
+53,89,22,Heart Attack Risk
+99,97,13,Normal
+124,87,37,Heart Attack Risk
+85,97,9,Normal
+50,89,39,Heart Attack Risk
+94,99,12,Normal
+94,98,13,Normal
+85,96,11,Normal
+121,88,24,Heart Attack Risk
+91,96,3,Normal
+77,99,12,Normal
+91,98,13,Normal
+80,97,4,Normal
+50,88,34,Heart Attack Risk
+90,98,4,Normal
+48,91,22,Heart Attack Risk
+87,95,6,Normal
+90,97,6,Normal
+77,95,0,Normal
+99,98,8,Normal
+69,96,8,Normal
+47,87,39,Heart Attack Risk
+66,97,12,Normal
+49,86,35,Heart Attack Risk
+48,90,30,Heart Attack Risk
+62,96,6,Normal
+79,96,10,Normal
+77,96,7,Normal
+53,88,25,Heart Attack Risk
+95,97,3,Normal
+97,97,3,Normal
+73,99,1,Normal
+111,90,25,Heart Attack Risk
+46,90,25,Heart Attack Risk
+53,86,38,Heart Attack Risk
+139,85,26,Heart Attack Risk
+51,91,22,Heart Attack Risk
+66,97,6,Normal
+94,98,12,Normal
+90,98,2,Normal
+71,98,12,Normal
+78,99,0,Normal
+52,90,32,Heart Attack Risk
+63,99,0,Normal
+49,90,30,Heart Attack Risk
+49,91,38,Heart Attack Risk
+111,91,34,Heart Attack Risk
+71,95,14,Normal
+54,87,36,Heart Attack Risk
+97,95,13,Normal
+111,89,36,Heart Attack Risk
+99,96,11,Normal
+64,95,0,Normal
+54,86,32,Heart Attack Risk
+45,91,29,Heart Attack Risk
+125,87,29,Heart Attack Risk
+64,99,3,Normal
+51,86,37,Heart Attack Risk
+74,98,9,Normal
+82,95,1,Normal
+77,98,9,Normal
+46,89,23,Heart Attack Risk
+76,96,6,Normal
+127,89,38,Heart Attack Risk
+136,85,23,Heart Attack Risk
+113,88,34,Heart Attack Risk
+51,86,31,Heart Attack Risk
+70,98,13,Normal
+76,98,8,Normal
+119,86,29,Heart Attack Risk
+112,91,37,Heart Attack Risk
+124,85,28,Heart Attack Risk
+93,98,8,Normal
+111,90,27,Heart Attack Risk
+125,87,22,Heart Attack Risk
+79,98,4,Normal
+61,96,4,Normal
+52,86,25,Heart Attack Risk
+118,88,32,Heart Attack Risk
+71,96,2,Normal
+115,86,30,Heart Attack Risk
+54,86,39,Heart Attack Risk
+61,97,12,Normal
+88,99,3,Normal
+69,95,5,Normal
+89,95,0,Normal
+122,87,39,Heart Attack Risk
+63,95,12,Normal
+134,90,33,Heart Attack Risk
+53,88,39,Heart Attack Risk
+52,91,29,Heart Attack Risk
+74,98,13,Normal
+71,96,2,Normal
+127,91,37,Heart Attack Risk
+77,98,0,Normal
+75,97,13,Normal
+113,91,24,Heart Attack Risk
+60,99,11,Normal
+65,95,0,Normal
+47,88,30,Heart Attack Risk
+77,96,8,Normal
+48,85,28,Heart Attack Risk
+119,87,25,Heart Attack Risk
+51,86,21,Heart Attack Risk
+99,99,8,Normal
+82,98,6,Normal
+97,96,3,Normal
+116,86,35,Heart Attack Risk
+49,87,23,Heart Attack Risk
+51,90,34,Heart Attack Risk
+60,97,6,Normal
+46,89,33,Heart Attack Risk
+116,88,27,Heart Attack Risk
+61,99,12,Normal
+137,86,20,Heart Attack Risk
+128,89,36,Heart Attack Risk
+138,91,20,Heart Attack Risk
+60,96,9,Normal
+61,95,8,Normal
+54,89,24,Heart Attack Risk
+126,90,28,Heart Attack Risk
+53,90,36,Heart Attack Risk
+124,86,34,Heart Attack Risk
+127,91,28,Heart Attack Risk
+80,97,1,Normal
+126,85,22,Heart Attack Risk
+129,85,35,Heart Attack Risk
+98,98,1,Normal
+53,86,32,Heart Attack Risk
+131,86,38,Heart Attack Risk
+81,99,6,Normal
+125,86,29,Heart Attack Risk
+127,90,38,Heart Attack Risk
+79,99,1,Normal
+64,99,5,Normal
+71,98,12,Normal
+86,95,5,Normal
+49,90,28,Heart Attack Risk
+69,97,2,Normal
+74,97,9,Normal
+49,87,27,Heart Attack Risk
+74,97,6,Normal
+50,85,37,Heart Attack Risk
+118,85,32,Heart Attack Risk
+51,86,31,Heart Attack Risk
+53,88,22,Heart Attack Risk
+45,86,28,Heart Attack Risk
+93,95,3,Normal
+68,95,12,Normal
+68,96,7,Normal
+112,86,27,Heart Attack Risk
+47,91,35,Heart Attack Risk
+60,97,3,Normal
+66,95,3,Normal
+99,97,4,Normal
+68,99,4,Normal
+92,95,12,Normal
+93,95,13,Normal
+117,88,21,Heart Attack Risk
+115,89,22,Heart Attack Risk
+66,97,0,Normal
+77,99,2,Normal
+134,85,33,Heart Attack Risk
+79,96,1,Normal
+66,99,1,Normal
+74,96,9,Normal
+46,87,32,Heart Attack Risk
+69,97,11,Normal
+85,99,11,Normal
+76,99,5,Normal
+53,86,24,Heart Attack Risk
+133,90,20,Heart Attack Risk
+65,99,10,Normal
+119,88,26,Heart Attack Risk
+117,91,37,Heart Attack Risk
+79,97,2,Normal
+61,98,0,Normal
+46,89,39,Heart Attack Risk
+60,99,9,Normal
+79,99,6,Normal
+82,96,11,Normal
+110,85,21,Heart Attack Risk
+111,90,30,Heart Attack Risk
+69,99,14,Normal
+47,85,28,Heart Attack Risk
+113,89,23,Heart Attack Risk
+91,98,9,Normal
+116,91,36,Heart Attack Risk
+53,86,36,Heart Attack Risk
+71,99,7,Normal
+48,88,37,Heart Attack Risk
+51,90,38,Heart Attack Risk
+78,99,9,Normal
+68,95,6,Normal
+89,97,0,Normal
+63,95,11,Normal
+97,96,13,Normal
+122,91,26,Heart Attack Risk
+49,91,34,Heart Attack Risk
+71,95,2,Normal
+72,99,11,Normal
+60,99,13,Normal
+47,90,30,Heart Attack Risk
+50,89,31,Heart Attack Risk
+63,97,1,Normal
+83,95,12,Normal
+75,96,6,Normal
+71,96,12,Normal
+47,91,32,Heart Attack Risk
+75,97,4,Normal
+94,98,14,Normal
+71,95,0,Normal
+133,88,34,Heart Attack Risk
+128,91,29,Heart Attack Risk
+96,98,11,Normal
+82,99,7,Normal
+61,98,0,Normal
+136,86,39,Heart Attack Risk
+70,96,7,Normal
+48,88,28,Heart Attack Risk
+130,86,23,Heart Attack Risk
+98,96,6,Normal
+131,85,34,Heart Attack Risk
+49,85,20,Heart Attack Risk
+68,99,0,Normal
+138,86,26,Heart Attack Risk
+97,98,6,Normal
+49,88,24,Heart Attack Risk
+114,89,34,Heart Attack Risk
+61,98,0,Normal
+78,97,12,Normal
+91,98,1,Normal
+53,88,36,Heart Attack Risk
+78,95,3,Normal
+89,98,4,Normal
+66,96,8,Normal
+80,95,5,Normal
+127,86,32,Heart Attack Risk
+50,85,35,Heart Attack Risk
+73,96,7,Normal
+93,99,3,Normal
+90,96,9,Normal
+116,90,33,Heart Attack Risk
+69,99,4,Normal
+126,87,31,Heart Attack Risk
+123,87,20,Heart Attack Risk
+92,97,14,Normal
+110,89,22,Heart Attack Risk
+74,96,9,Normal
+79,97,9,Normal
+45,91,31,Heart Attack Risk
+72,96,10,Normal
+126,91,27,Heart Attack Risk
+80,98,10,Normal
+53,90,26,Heart Attack Risk
+53,85,39,Heart Attack Risk
+78,99,13,Normal
+52,88,38,Heart Attack Risk
+98,99,13,Normal
+85,96,6,Normal
+115,89,26,Heart Attack Risk
+126,89,35,Heart Attack Risk
+95,97,0,Normal
+125,88,37,Heart Attack Risk
+95,98,8,Normal
+82,95,4,Normal
+49,86,22,Heart Attack Risk
+67,98,1,Normal
+66,95,1,Normal
+83,96,3,Normal
+96,97,7,Normal
+83,98,1,Normal
+84,99,2,Normal
+97,98,11,Normal
+52,88,27,Heart Attack Risk
+65,97,6,Normal
+73,99,6,Normal
+48,85,21,Heart Attack Risk
+73,95,13,Normal
+85,98,12,Normal
+52,90,38,Heart Attack Risk
+51,90,26,Heart Attack Risk
+49,85,20,Heart Attack Risk
+113,86,26,Heart Attack Risk
+77,97,14,Normal
+85,95,11,Normal
+93,96,0,Normal
+60,95,1,Normal
+71,98,12,Normal
+82,95,8,Normal
+122,91,21,Heart Attack Risk
+81,96,3,Normal
+88,99,14,Normal
+66,99,10,Normal
+53,90,24,Heart Attack Risk
+50,90,24,Heart Attack Risk
+48,85,36,Heart Attack Risk
+48,87,38,Heart Attack Risk
+47,90,35,Heart Attack Risk
+77,98,2,Normal
+71,95,2,Normal
+64,99,14,Normal
+81,99,10,Normal
+96,98,1,Normal
+77,96,13,Normal
+122,89,25,Heart Attack Risk
+49,89,29,Heart Attack Risk
+91,96,11,Normal
+133,91,26,Heart Attack Risk
+93,95,9,Normal
+131,86,38,Heart Attack Risk
+47,85,37,Heart Attack Risk
+76,96,6,Normal
+53,87,33,Heart Attack Risk
+70,97,2,Normal
+91,96,5,Normal
+46,88,38,Heart Attack Risk
+71,95,14,Normal
+70,97,12,Normal
+63,99,3,Normal
+53,87,23,Heart Attack Risk
+131,90,33,Heart Attack Risk
+47,90,30,Heart Attack Risk
+66,96,12,Normal
+47,91,21,Heart Attack Risk
+50,87,31,Heart Attack Risk
+75,98,7,Normal
+110,91,38,Heart Attack Risk
+60,99,5,Normal
+70,95,14,Normal
+52,90,24,Heart Attack Risk
+71,95,5,Normal
+70,97,2,Normal
+71,99,11,Normal
+134,91,31,Heart Attack Risk
+61,99,3,Normal
+120,90,32,Heart Attack Risk
+71,97,12,Normal
+98,99,14,Normal
+51,86,21,Heart Attack Risk
+138,91,27,Heart Attack Risk
+95,97,1,Normal
+122,91,33,Heart Attack Risk
+119,89,32,Heart Attack Risk
+76,95,0,Normal
+50,85,34,Heart Attack Risk
+89,99,3,Normal
+110,90,32,Heart Attack Risk
+129,85,34,Heart Attack Risk
+80,98,7,Normal
+94,98,0,Normal
+92,96,14,Normal
+76,96,0,Normal
+90,97,13,Normal
+74,99,3,Normal
+61,99,0,Normal
+69,96,2,Normal
+66,99,7,Normal
+83,97,3,Normal
+80,99,14,Normal
+72,95,1,Normal
+52,89,27,Heart Attack Risk
+45,89,31,Heart Attack Risk
+53,85,21,Heart Attack Risk
+69,95,6,Normal
+83,96,10,Normal
+114,89,21,Heart Attack Risk
+126,91,21,Heart Attack Risk
+133,91,37,Heart Attack Risk
+73,99,14,Normal
+97,97,3,Normal
+71,96,11,Normal
+46,89,31,Heart Attack Risk
+69,95,6,Normal
+66,97,2,Normal
+138,90,36,Heart Attack Risk
+62,98,1,Normal
+75,96,9,Normal
+51,87,31,Heart Attack Risk
+61,98,4,Normal
+91,97,4,Normal
+50,85,27,Heart Attack Risk
+90,98,2,Normal
+125,85,38,Heart Attack Risk
+45,91,22,Heart Attack Risk
+74,95,3,Normal
+47,86,30,Heart Attack Risk
+87,99,9,Normal
+133,90,22,Heart Attack Risk
+52,85,20,Heart Attack Risk
+124,90,31,Heart Attack Risk
+117,89,30,Heart Attack Risk
+53,85,31,Heart Attack Risk
+87,97,3,Normal
+47,85,21,Heart Attack Risk
+76,97,0,Normal
+97,99,14,Normal
+128,86,33,Heart Attack Risk
+84,98,13,Normal
+48,90,21,Heart Attack Risk
+63,98,14,Normal
+94,98,9,Normal
+96,98,7,Normal
+123,90,23,Heart Attack Risk
+73,98,5,Normal
+65,99,11,Normal
+45,90,35,Heart Attack Risk
+65,97,8,Normal
+94,97,14,Normal
+89,96,1,Normal
+127,89,20,Heart Attack Risk
+123,90,37,Heart Attack Risk
+47,86,32,Heart Attack Risk
+54,90,35,Heart Attack Risk
+65,95,3,Normal
+114,86,29,Heart Attack Risk
+87,98,4,Normal
+97,99,3,Normal
+138,86,26,Heart Attack Risk
+82,99,12,Normal
+45,91,27,Heart Attack Risk
+90,95,4,Normal
+118,91,39,Heart Attack Risk
+83,98,11,Normal
+83,95,12,Normal
+52,88,21,Heart Attack Risk
+126,87,29,Heart Attack Risk
+83,95,5,Normal
+110,88,35,Heart Attack Risk
+52,85,28,Heart Attack Risk
+118,85,34,Heart Attack Risk
+62,99,2,Normal
+52,90,25,Heart Attack Risk
+125,85,28,Heart Attack Risk
+79,95,6,Normal
+52,89,30,Heart Attack Risk
+127,90,31,Heart Attack Risk
+130,87,21,Heart Attack Risk
+83,99,9,Normal
+123,87,31,Heart Attack Risk
+112,89,38,Heart Attack Risk
+47,90,30,Heart Attack Risk
+89,99,3,Normal
+85,97,1,Normal
+76,95,7,Normal
+126,87,29,Heart Attack Risk
+133,85,38,Heart Attack Risk
+90,97,12,Normal
+127,88,29,Heart Attack Risk
+98,95,0,Normal
+75,99,11,Normal
+67,99,9,Normal
+67,95,14,Normal
+71,95,9,Normal
+138,85,25,Heart Attack Risk
+65,96,4,Normal
+52,87,38,Heart Attack Risk
+98,95,3,Normal
+46,86,35,Heart Attack Risk
+50,90,33,Heart Attack Risk
+50,88,36,Heart Attack Risk
+72,97,9,Normal
+95,97,5,Normal
+122,85,20,Heart Attack Risk
+66,96,0,Normal
+63,98,7,Normal
+96,99,8,Normal
+126,88,36,Heart Attack Risk
+60,95,0,Normal
+82,99,0,Normal
+97,99,2,Normal
+94,97,1,Normal
+139,88,31,Heart Attack Risk
+75,98,10,Normal
+61,96,12,Normal
+115,88,26,Heart Attack Risk
+73,95,3,Normal
+45,89,39,Heart Attack Risk
+46,89,20,Heart Attack Risk
+99,97,12,Normal
+51,86,34,Heart Attack Risk
+60,95,14,Normal
+95,95,5,Normal
+53,90,21,Heart Attack Risk
+137,91,34,Heart Attack Risk
+93,95,1,Normal
+51,91,23,Heart Attack Risk
+82,97,13,Normal
+68,96,2,Normal
+68,99,6,Normal
+87,95,11,Normal
+118,89,34,Heart Attack Risk
+134,91,21,Heart Attack Risk
+96,98,11,Normal
+131,88,31,Heart Attack Risk
+120,86,27,Heart Attack Risk
+124,90,29,Heart Attack Risk
+122,89,33,Heart Attack Risk
+117,86,21,Heart Attack Risk
+134,90,36,Heart Attack Risk
+126,85,38,Heart Attack Risk
+85,95,0,Normal
+94,96,10,Normal
+99,97,12,Normal
+80,99,10,Normal
+110,89,23,Heart Attack Risk
+127,87,24,Heart Attack Risk
+60,99,8,Normal
+54,85,26,Heart Attack Risk
+84,96,11,Normal
+96,97,1,Normal
+82,99,13,Normal
+94,95,4,Normal
+68,95,2,Normal
+76,98,14,Normal
+96,95,0,Normal
+68,97,1,Normal
+66,98,13,Normal
+45,91,22,Heart Attack Risk
+65,96,11,Normal
+86,96,3,Normal
+50,86,34,Heart Attack Risk
+99,99,3,Normal
+90,95,1,Normal
+95,95,6,Normal
+50,87,25,Heart Attack Risk
+110,86,28,Heart Attack Risk
+50,88,25,Heart Attack Risk
+48,89,38,Heart Attack Risk
+83,97,7,Normal
+84,98,11,Normal
+45,90,23,Heart Attack Risk
+52,88,27,Heart Attack Risk
+124,85,23,Heart Attack Risk
+45,88,25,Heart Attack Risk
+78,95,11,Normal
+95,98,5,Normal
+87,97,3,Normal
+52,91,26,Heart Attack Risk
+98,98,12,Normal
+49,87,27,Heart Attack Risk
+47,91,26,Heart Attack Risk
+45,85,34,Heart Attack Risk
+48,91,24,Heart Attack Risk
+117,87,29,Heart Attack Risk
+123,89,32,Heart Attack Risk
+83,97,10,Normal
+78,99,10,Normal
+110,87,24,Heart Attack Risk
+50,86,39,Heart Attack Risk
+96,97,6,Normal
+85,99,14,Normal
+45,90,34,Heart Attack Risk
+45,91,33,Heart Attack Risk
+51,86,27,Heart Attack Risk
+93,95,7,Normal
+67,98,13,Normal
+129,85,38,Heart Attack Risk
+50,86,29,Heart Attack Risk
+124,88,29,Heart Attack Risk
+82,97,9,Normal
+51,86,20,Heart Attack Risk
+120,85,31,Heart Attack Risk
+78,96,11,Normal
+97,98,0,Normal
+97,95,13,Normal
+119,91,23,Heart Attack Risk
+92,97,14,Normal
+87,98,1,Normal
+112,87,23,Heart Attack Risk
+113,86,30,Heart Attack Risk
+98,97,7,Normal
+47,89,35,Heart Attack Risk
+125,90,28,Heart Attack Risk
+45,86,33,Heart Attack Risk
+89,99,2,Normal
+136,89,20,Heart Attack Risk
+130,85,27,Heart Attack Risk
+96,99,13,Normal
+45,90,23,Heart Attack Risk
+90,98,9,Normal
+97,98,10,Normal
+87,95,6,Normal
+47,90,23,Heart Attack Risk
+79,97,8,Normal
+113,88,38,Heart Attack Risk
+60,98,5,Normal
+117,91,36,Heart Attack Risk
+132,87,21,Heart Attack Risk
+95,99,0,Normal
+71,98,6,Normal
+46,90,35,Heart Attack Risk
+138,88,25,Heart Attack Risk
+82,98,4,Normal
+45,85,36,Heart Attack Risk
+76,98,1,Normal
+135,89,39,Heart Attack Risk
+71,97,4,Normal
+98,95,13,Normal
+69,99,12,Normal
+70,96,12,Normal
+77,97,4,Normal
+124,88,32,Heart Attack Risk
+53,85,26,Heart Attack Risk
+54,87,28,Heart Attack Risk
+82,97,5,Normal
+96,96,0,Normal
+52,87,21,Heart Attack Risk
+120,85,22,Heart Attack Risk
+122,85,23,Heart Attack Risk
+54,86,29,Heart Attack Risk
+132,86,32,Heart Attack Risk
+46,91,39,Heart Attack Risk
+129,88,23,Heart Attack Risk
+45,86,22,Heart Attack Risk
+46,88,24,Heart Attack Risk
+77,99,2,Normal
+127,91,25,Heart Attack Risk
+68,96,4,Normal
+76,99,5,Normal
+89,97,9,Normal
+77,99,10,Normal
+99,99,6,Normal
+95,96,4,Normal
+120,89,34,Heart Attack Risk
+63,96,7,Normal
+99,99,12,Normal
+54,90,37,Heart Attack Risk
+88,96,12,Normal
+74,98,14,Normal
+120,90,27,Heart Attack Risk
+116,91,25,Heart Attack Risk
+60,95,2,Normal
+62,96,0,Normal
+88,99,0,Normal
+121,86,24,Heart Attack Risk
+88,95,0,Normal
+97,95,11,Normal
+69,96,8,Normal
+46,88,26,Heart Attack Risk
+50,88,31,Heart Attack Risk
+91,99,3,Normal
+82,98,2,Normal
+51,85,28,Heart Attack Risk
+85,95,7,Normal
+67,96,10,Normal
+97,99,7,Normal
+91,99,12,Normal
+125,90,23,Heart Attack Risk
+46,88,29,Heart Attack Risk
+49,88,29,Heart Attack Risk
+53,89,37,Heart Attack Risk
+69,98,9,Normal
+80,99,4,Normal
+131,85,31,Heart Attack Risk
+54,89,35,Heart Attack Risk
+74,95,13,Normal
+98,95,12,Normal
+99,97,0,Normal
+128,89,30,Heart Attack Risk
+118,87,25,Heart Attack Risk
+87,98,8,Normal
+111,91,20,Heart Attack Risk
+53,86,32,Heart Attack Risk
+70,95,8,Normal
+65,95,6,Normal
+135,91,35,Heart Attack Risk
+93,99,3,Normal
+52,85,37,Heart Attack Risk
+122,85,31,Heart Attack Risk
+90,96,12,Normal
+135,86,23,Heart Attack Risk
+49,85,27,Heart Attack Risk
+92,99,2,Normal
+139,91,21,Heart Attack Risk
+63,99,9,Normal
+86,96,1,Normal
+128,91,22,Heart Attack Risk
+53,87,34,Heart Attack Risk
+95,95,13,Normal
+94,99,12,Normal
+49,89,29,Heart Attack Risk
+71,98,1,Normal
+45,88,37,Heart Attack Risk
+93,97,4,Normal
+78,99,2,Normal
+128,89,37,Heart Attack Risk
+47,85,25,Heart Attack Risk
+72,99,9,Normal
+129,85,38,Heart Attack Risk
+49,87,24,Heart Attack Risk
+136,85,38,Heart Attack Risk
+115,86,26,Heart Attack Risk
+83,95,0,Normal
+84,99,9,Normal
+50,89,33,Heart Attack Risk
+80,98,4,Normal
+118,87,32,Heart Attack Risk
+81,96,14,Normal
+68,95,13,Normal
+121,87,39,Heart Attack Risk
+76,97,4,Normal
+80,99,5,Normal
+94,97,11,Normal
+131,88,25,Heart Attack Risk
+53,86,39,Heart Attack Risk
+47,87,38,Heart Attack Risk
+79,99,1,Normal
+127,90,26,Heart Attack Risk
+52,87,22,Heart Attack Risk
+99,99,5,Normal
+119,89,25,Heart Attack Risk
+87,97,10,Normal
+88,98,4,Normal
+51,85,32,Heart Attack Risk
+111,87,28,Heart Attack Risk
+85,97,7,Normal
+46,88,37,Heart Attack Risk
+47,91,23,Heart Attack Risk
+121,91,21,Heart Attack Risk
+85,97,12,Normal
+68,95,7,Normal
+46,89,34,Heart Attack Risk
+50,87,33,Heart Attack Risk
+67,95,9,Normal
+77,98,5,Normal
+111,89,20,Heart Attack Risk
+136,89,30,Heart Attack Risk
+87,95,2,Normal
+45,89,24,Heart Attack Risk
+127,88,24,Heart Attack Risk
+92,96,6,Normal
+96,99,0,Normal
+76,95,9,Normal
+81,97,8,Normal
+74,98,5,Normal
+50,91,29,Heart Attack Risk
+53,86,34,Heart Attack Risk
+138,85,26,Heart Attack Risk
+118,86,23,Heart Attack Risk
+80,96,4,Normal
+70,97,7,Normal
+54,91,36,Heart Attack Risk
+77,96,10,Normal
+62,95,10,Normal
+131,86,26,Heart Attack Risk
+47,88,26,Heart Attack Risk
+49,88,33,Heart Attack Risk
+79,97,2,Normal
+49,91,25,Heart Attack Risk
+99,99,14,Normal
+137,91,37,Heart Attack Risk
+47,86,22,Heart Attack Risk
+45,86,28,Heart Attack Risk
+82,97,13,Normal
+120,86,36,Heart Attack Risk
+91,96,9,Normal
+97,97,6,Normal
+76,96,4,Normal
+95,96,11,Normal
+130,91,31,Heart Attack Risk
+92,95,8,Normal
+119,91,22,Heart Attack Risk
+91,97,2,Normal
+98,95,0,Normal
+84,96,13,Normal
+134,91,23,Heart Attack Risk
+94,96,11,Normal
+80,98,4,Normal
+73,97,9,Normal
+83,96,7,Normal
+135,87,26,Heart Attack Risk
+97,97,1,Normal
+97,96,12,Normal
+118,88,28,Heart Attack Risk
+76,96,9,Normal
+54,90,25,Heart Attack Risk
+47,91,31,Heart Attack Risk
+49,90,37,Heart Attack Risk
+135,89,26,Heart Attack Risk
+73,96,14,Normal
+45,90,25,Heart Attack Risk
+64,95,7,Normal
+78,96,9,Normal
+45,88,38,Heart Attack Risk
+53,85,30,Heart Attack Risk
+74,96,11,Normal
+88,95,5,Normal
+83,97,7,Normal
+87,95,7,Normal
+76,96,10,Normal
+130,87,30,Heart Attack Risk
+83,99,12,Normal
+128,88,20,Heart Attack Risk
+129,89,21,Heart Attack Risk
+122,91,27,Heart Attack Risk
+73,98,9,Normal
+52,86,36,Heart Attack Risk
+90,98,1,Normal
+65,95,12,Normal
+74,97,13,Normal
+50,91,23,Heart Attack Risk
+97,98,8,Normal
+95,96,8,Normal
+92,96,6,Normal
+90,96,10,Normal
+113,86,28,Heart Attack Risk
+51,91,24,Heart Attack Risk
+89,97,11,Normal
+94,99,7,Normal
+46,90,30,Heart Attack Risk
+138,88,32,Heart Attack Risk
+64,97,10,Normal
+114,87,36,Heart Attack Risk
+62,97,9,Normal
+80,95,3,Normal
+45,85,30,Heart Attack Risk
+128,86,22,Heart Attack Risk
+54,85,27,Heart Attack Risk
+129,89,29,Heart Attack Risk
+50,85,29,Heart Attack Risk
+131,91,24,Heart Attack Risk
+48,87,32,Heart Attack Risk
+54,87,31,Heart Attack Risk
+46,88,28,Heart Attack Risk
+51,87,26,Heart Attack Risk
+67,95,11,Normal
+73,98,3,Normal
+131,87,26,Heart Attack Risk
+126,87,27,Heart Attack Risk
+70,96,14,Normal
+136,87,36,Heart Attack Risk
+111,90,34,Heart Attack Risk
+66,98,0,Normal
+67,97,10,Normal
+48,90,29,Heart Attack Risk
+116,86,22,Heart Attack Risk
+77,98,7,Normal
+81,99,4,Normal
+51,86,37,Heart Attack Risk
+133,90,21,Heart Attack Risk
+131,88,38,Heart Attack Risk
+121,88,35,Heart Attack Risk
+70,97,0,Normal
+72,95,4,Normal
+52,88,29,Heart Attack Risk
+49,91,33,Heart Attack Risk
+52,86,28,Heart Attack Risk
+63,97,0,Normal
+134,89,39,Heart Attack Risk
+114,90,38,Heart Attack Risk
+60,98,8,Normal
+73,95,14,Normal
+130,87,23,Heart Attack Risk
+111,89,20,Heart Attack Risk
+48,91,27,Heart Attack Risk
+139,89,34,Heart Attack Risk
+67,96,2,Normal
+79,99,11,Normal
+74,98,4,Normal
+124,89,22,Heart Attack Risk
+88,96,1,Normal
+52,91,36,Heart Attack Risk
+74,98,13,Normal
+87,97,0,Normal
+67,96,8,Normal
+70,99,9,Normal
+132,85,31,Heart Attack Risk
+75,96,13,Normal
+135,85,35,Heart Attack Risk
+83,98,10,Normal
+51,90,35,Heart Attack Risk
+124,91,33,Heart Attack Risk
+85,97,3,Normal
+61,97,7,Normal
+51,88,22,Heart Attack Risk
+135,91,20,Heart Attack Risk
+91,97,10,Normal
+119,85,31,Heart Attack Risk
+71,95,6,Normal
+123,90,35,Heart Attack Risk
+78,96,3,Normal
+116,87,37,Heart Attack Risk
+73,97,6,Normal
+62,95,5,Normal
+86,95,8,Normal
+69,99,14,Normal
+113,86,27,Heart Attack Risk
+127,91,23,Heart Attack Risk
+47,88,27,Heart Attack Risk
+114,90,20,Heart Attack Risk
+134,90,35,Heart Attack Risk
+46,91,29,Heart Attack Risk
+76,97,12,Normal
+136,90,32,Heart Attack Risk
+132,91,34,Heart Attack Risk
+62,97,6,Normal
+45,88,34,Heart Attack Risk
+121,90,30,Heart Attack Risk
+116,87,31,Heart Attack Risk
+127,86,26,Heart Attack Risk
+93,97,9,Normal
+50,86,21,Heart Attack Risk
+47,85,35,Heart Attack Risk
+87,99,12,Normal
+97,97,9,Normal
+110,85,31,Heart Attack Risk
+89,95,11,Normal
+67,97,8,Normal
+121,87,20,Heart Attack Risk
+139,88,35,Heart Attack Risk
+120,91,25,Heart Attack Risk
+45,89,20,Heart Attack Risk
+61,97,6,Normal
+97,96,5,Normal
+51,85,26,Heart Attack Risk
+51,87,37,Heart Attack Risk
+64,96,9,Normal
+82,98,5,Normal
+99,97,5,Normal
+111,90,26,Heart Attack Risk
+139,86,32,Heart Attack Risk
+46,86,37,Heart Attack Risk
+132,87,26,Heart Attack Risk
+120,91,23,Heart Attack Risk
+76,95,10,Normal
+89,98,5,Normal
+45,87,37,Heart Attack Risk
+139,89,34,Heart Attack Risk
+113,88,37,Heart Attack Risk
+70,99,8,Normal
+45,85,31,Heart Attack Risk
+50,88,28,Heart Attack Risk
+123,87,39,Heart Attack Risk
+132,91,24,Heart Attack Risk
+84,99,4,Normal
+52,89,32,Heart Attack Risk
+78,98,12,Normal
+64,96,12,Normal
+91,97,13,Normal
+135,91,21,Heart Attack Risk
+67,98,14,Normal
+61,97,8,Normal
+64,99,13,Normal
+69,98,14,Normal
+91,98,3,Normal
+126,90,27,Heart Attack Risk
+95,95,6,Normal
+124,90,29,Heart Attack Risk
+53,85,20,Heart Attack Risk
+47,85,31,Heart Attack Risk
+47,89,30,Heart Attack Risk
+63,99,11,Normal
+116,87,26,Heart Attack Risk
+48,91,30,Heart Attack Risk
+53,85,23,Heart Attack Risk
+49,90,38,Heart Attack Risk
+82,95,6,Normal
+81,98,9,Normal
+54,85,31,Heart Attack Risk
+79,98,10,Normal
+134,86,30,Heart Attack Risk
+45,86,32,Heart Attack Risk
+96,95,2,Normal
+92,96,6,Normal
+79,97,4,Normal
+113,87,23,Heart Attack Risk
+52,89,30,Heart Attack Risk
+76,96,8,Normal
+120,89,20,Heart Attack Risk
+84,95,12,Normal
+70,98,4,Normal
+46,89,30,Heart Attack Risk
+79,98,2,Normal
+116,86,27,Heart Attack Risk
+130,86,29,Heart Attack Risk
+71,99,4,Normal
+78,97,12,Normal
+60,95,14,Normal
+46,90,31,Heart Attack Risk
+50,90,37,Heart Attack Risk
+84,99,2,Normal
+45,85,39,Heart Attack Risk
+87,95,11,Normal
+89,95,1,Normal
+47,91,20,Heart Attack Risk
+90,97,1,Normal
+127,90,26,Heart Attack Risk
+45,89,25,Heart Attack Risk
+134,88,23,Heart Attack Risk
+133,85,34,Heart Attack Risk
+63,97,1,Normal
+113,89,29,Heart Attack Risk
+47,86,23,Heart Attack Risk
+93,98,12,Normal
+95,97,3,Normal
+85,96,13,Normal
+65,97,9,Normal
+135,91,29,Heart Attack Risk
+69,96,13,Normal
+88,96,0,Normal
+88,96,2,Normal
+65,99,8,Normal
+114,91,20,Heart Attack Risk
+52,87,26,Heart Attack Risk
+81,95,2,Normal
+87,96,3,Normal
+79,97,14,Normal
+113,91,34,Heart Attack Risk
+54,89,31,Heart Attack Risk
+84,99,10,Normal
+62,98,5,Normal
+53,89,22,Heart Attack Risk
+61,95,10,Normal
+74,98,12,Normal
+51,89,20,Heart Attack Risk
+132,85,21,Heart Attack Risk
+134,87,37,Heart Attack Risk
+50,90,32,Heart Attack Risk
+90,98,10,Normal
+67,96,11,Normal
+50,87,29,Heart Attack Risk
+133,88,29,Heart Attack Risk
+133,85,20,Heart Attack Risk
+65,98,1,Normal
+83,99,10,Normal
+93,99,13,Normal
+50,90,21,Heart Attack Risk
+64,98,0,Normal
+50,91,33,Heart Attack Risk
+81,96,8,Normal
+48,91,36,Heart Attack Risk
+99,95,11,Normal
+50,86,22,Heart Attack Risk
+99,95,6,Normal
+70,96,4,Normal
+137,91,33,Heart Attack Risk
+98,98,1,Normal
+126,91,28,Heart Attack Risk
+60,95,1,Normal
+63,97,1,Normal
+66,95,6,Normal
+68,97,4,Normal
+95,96,11,Normal
+81,98,12,Normal
+93,99,13,Normal
+92,95,12,Normal
+136,88,27,Heart Attack Risk
+94,98,10,Normal
+137,86,24,Heart Attack Risk
+133,88,22,Heart Attack Risk
+66,95,0,Normal
+67,99,7,Normal
+61,97,14,Normal
+65,98,5,Normal
+81,99,7,Normal
+139,89,30,Heart Attack Risk
+60,98,4,Normal
+52,89,32,Heart Attack Risk
+128,88,25,Heart Attack Risk
+75,96,9,Normal
+50,90,24,Heart Attack Risk
+121,85,26,Heart Attack Risk
+66,98,7,Normal
+54,88,22,Heart Attack Risk
+52,90,31,Heart Attack Risk
+53,87,27,Heart Attack Risk
+46,88,37,Heart Attack Risk
+47,89,35,Heart Attack Risk
+93,97,5,Normal
+48,91,26,Heart Attack Risk
+98,97,2,Normal
+49,86,39,Heart Attack Risk
+54,88,38,Heart Attack Risk
+118,89,21,Heart Attack Risk
+51,89,38,Heart Attack Risk
+84,95,12,Normal
+126,91,29,Heart Attack Risk
+111,85,20,Heart Attack Risk
+113,87,38,Heart Attack Risk
+54,91,35,Heart Attack Risk
+47,89,24,Heart Attack Risk
+136,87,37,Heart Attack Risk
+87,97,13,Normal
+84,97,6,Normal
+111,86,33,Heart Attack Risk
+61,97,4,Normal
+112,90,27,Heart Attack Risk
+60,99,11,Normal
+123,85,32,Heart Attack Risk
+134,85,22,Heart Attack Risk
+77,96,5,Normal
+127,88,29,Heart Attack Risk
+99,95,4,Normal
+65,97,12,Normal
+84,96,4,Normal
+93,99,1,Normal
+49,88,30,Heart Attack Risk
+61,95,12,Normal
+95,97,9,Normal
+98,97,12,Normal
+99,97,3,Normal
+111,91,32,Heart Attack Risk
+53,87,24,Heart Attack Risk
+84,99,9,Normal
+49,90,37,Heart Attack Risk
+85,95,14,Normal
+132,88,30,Heart Attack Risk
+94,95,2,Normal
+51,91,23,Heart Attack Risk
+67,97,12,Normal
+85,95,3,Normal
+46,90,38,Heart Attack Risk
+69,98,13,Normal
+128,89,26,Heart Attack Risk
+60,98,2,Normal
+87,98,14,Normal
+77,97,1,Normal
+78,95,1,Normal
+62,96,4,Normal
+80,96,12,Normal
+47,86,29,Heart Attack Risk
+50,91,28,Heart Attack Risk
+79,95,5,Normal
+72,99,1,Normal
+73,97,8,Normal
+51,88,33,Heart Attack Risk
+130,90,21,Heart Attack Risk
+128,85,29,Heart Attack Risk
+53,87,33,Heart Attack Risk
+84,99,12,Normal
+139,90,22,Heart Attack Risk
+110,88,33,Heart Attack Risk
+65,97,13,Normal
+82,96,10,Normal
+85,96,6,Normal
+46,86,37,Heart Attack Risk
+60,97,4,Normal
+131,86,38,Heart Attack Risk
+76,97,3,Normal
+135,90,22,Heart Attack Risk
+114,89,30,Heart Attack Risk
+48,85,20,Heart Attack Risk
+49,89,39,Heart Attack Risk
+49,88,26,Heart Attack Risk
+47,85,38,Heart Attack Risk
+51,86,32,Heart Attack Risk
+48,86,31,Heart Attack Risk
+139,90,26,Heart Attack Risk
+76,99,3,Normal
+54,89,35,Heart Attack Risk
+73,95,1,Normal
+74,98,3,Normal
+97,96,11,Normal
+68,97,1,Normal
+75,98,13,Normal
+128,86,31,Heart Attack Risk
+49,89,27,Heart Attack Risk
+45,89,28,Heart Attack Risk
+82,99,3,Normal
+137,90,32,Heart Attack Risk
+61,98,11,Normal
+99,99,3,Normal
+96,99,11,Normal
+132,89,38,Heart Attack Risk
+47,88,25,Heart Attack Risk
+116,85,39,Heart Attack Risk
+62,99,5,Normal
+66,97,5,Normal
+92,98,14,Normal
+139,85,21,Heart Attack Risk
+63,96,7,Normal
+49,86,28,Heart Attack Risk
+110,87,24,Heart Attack Risk
+123,90,36,Heart Attack Risk
+89,99,8,Normal
+76,98,6,Normal
+50,85,30,Heart Attack Risk
+117,89,27,Heart Attack Risk
+93,95,14,Normal
+133,85,37,Heart Attack Risk
+128,91,24,Heart Attack Risk
+119,89,35,Heart Attack Risk
+115,90,32,Heart Attack Risk
+110,91,30,Heart Attack Risk
+61,98,13,Normal
+116,86,20,Heart Attack Risk
+54,88,30,Heart Attack Risk
+133,90,39,Heart Attack Risk
+139,85,20,Heart Attack Risk
+97,98,8,Normal
+123,89,30,Heart Attack Risk
+128,88,20,Heart Attack Risk
+137,89,23,Heart Attack Risk
+68,99,7,Normal
+124,85,28,Heart Attack Risk
+134,88,30,Heart Attack Risk
+95,99,2,Normal
+61,99,4,Normal
+131,91,39,Heart Attack Risk
+52,85,31,Heart Attack Risk
+124,85,21,Heart Attack Risk
+63,95,2,Normal
+74,97,7,Normal
+80,98,13,Normal
+110,90,22,Heart Attack Risk
+119,91,24,Heart Attack Risk
+65,96,7,Normal
+115,87,23,Heart Attack Risk
+72,97,9,Normal
+48,86,37,Heart Attack Risk
+45,89,34,Heart Attack Risk
+52,91,31,Heart Attack Risk
+97,98,10,Normal
+119,85,22,Heart Attack Risk
+85,98,13,Normal
+120,87,36,Heart Attack Risk
+95,99,2,Normal
+113,90,26,Heart Attack Risk
+50,85,22,Heart Attack Risk
+84,99,4,Normal
+47,87,30,Heart Attack Risk
+99,95,14,Normal
+65,99,0,Normal
+93,99,2,Normal
+50,85,27,Heart Attack Risk
+84,97,6,Normal
+73,95,13,Normal
+117,89,32,Heart Attack Risk
+70,97,4,Normal
+126,85,36,Heart Attack Risk
+76,96,11,Normal
+91,96,8,Normal
+63,96,12,Normal
+46,87,22,Heart Attack Risk
+112,85,32,Heart Attack Risk
+73,99,1,Normal
+64,98,5,Normal
+61,96,11,Normal
+46,91,25,Heart Attack Risk
+111,87,33,Heart Attack Risk
+85,95,9,Normal
+129,85,31,Heart Attack Risk
+71,99,1,Normal
+133,90,36,Heart Attack Risk
+45,90,34,Heart Attack Risk
+94,98,1,Normal
+122,87,34,Heart Attack Risk
+124,89,36,Heart Attack Risk
+74,98,4,Normal
+88,95,0,Normal
+54,85,36,Heart Attack Risk
+46,91,28,Heart Attack Risk
+60,99,2,Normal
+77,98,8,Normal
+73,98,9,Normal
+51,85,22,Heart Attack Risk
+94,98,14,Normal
+51,90,27,Heart Attack Risk
+66,99,4,Normal
+77,97,2,Normal
+54,87,34,Heart Attack Risk
+74,95,3,Normal
+77,97,5,Normal
+95,95,5,Normal
+45,89,38,Heart Attack Risk
+80,97,6,Normal
+133,88,35,Heart Attack Risk
+115,88,31,Heart Attack Risk
+62,99,6,Normal
+132,90,25,Heart Attack Risk
+78,98,12,Normal
+66,95,9,Normal
+48,85,38,Heart Attack Risk
+97,96,6,Normal
+86,99,7,Normal
+124,87,20,Heart Attack Risk
+53,87,36,Heart Attack Risk
+127,91,35,Heart Attack Risk
+133,91,25,Heart Attack Risk
+130,88,24,Heart Attack Risk
+46,90,21,Heart Attack Risk
+138,86,27,Heart Attack Risk
+123,89,28,Heart Attack Risk
+67,98,13,Normal
+62,98,9,Normal
+94,97,4,Normal
+48,85,37,Heart Attack Risk
+47,85,30,Heart Attack Risk
+124,89,34,Heart Attack Risk
+96,98,14,Normal
+71,99,0,Normal
+83,99,2,Normal
+62,96,8,Normal
+126,88,22,Heart Attack Risk
+95,95,4,Normal
+125,89,23,Heart Attack Risk
+60,98,12,Normal
+131,88,38,Heart Attack Risk
+124,91,29,Heart Attack Risk
+77,97,6,Normal
+47,91,37,Heart Attack Risk
+46,87,23,Heart Attack Risk
+124,86,22,Heart Attack Risk
+96,97,12,Normal
+127,91,36,Heart Attack Risk
+88,99,13,Normal
+45,91,32,Heart Attack Risk
+120,89,35,Heart Attack Risk
+45,88,34,Heart Attack Risk
+47,90,36,Heart Attack Risk
+132,85,39,Heart Attack Risk
+50,89,34,Heart Attack Risk
+69,95,1,Normal
+98,96,3,Normal
+74,95,14,Normal
+61,98,9,Normal
+93,95,1,Normal
+94,99,4,Normal
+72,95,1,Normal
+70,97,2,Normal
+69,98,7,Normal
+72,98,13,Normal
+74,98,7,Normal
+49,86,28,Heart Attack Risk
+74,96,3,Normal
+116,89,32,Heart Attack Risk
+133,91,25,Heart Attack Risk
+53,89,26,Heart Attack Risk
+71,97,7,Normal
+51,89,36,Heart Attack Risk
+48,87,33,Heart Attack Risk
+53,91,31,Heart Attack Risk
+51,91,35,Heart Attack Risk
+112,86,34,Heart Attack Risk
+93,98,8,Normal
+81,98,1,Normal
+122,87,38,Heart Attack Risk
+114,91,35,Heart Attack Risk
+54,88,35,Heart Attack Risk
+84,97,7,Normal
+118,86,25,Heart Attack Risk
+77,98,3,Normal
+47,85,33,Heart Attack Risk
+60,98,9,Normal
+93,98,8,Normal
+132,88,37,Heart Attack Risk
+124,87,23,Heart Attack Risk
+50,89,39,Heart Attack Risk
+93,98,0,Normal
+67,97,5,Normal
+116,91,20,Heart Attack Risk
+112,91,30,Heart Attack Risk
+48,89,38,Heart Attack Risk
+98,95,9,Normal
+53,87,39,Heart Attack Risk
+120,90,22,Heart Attack Risk
+75,95,8,Normal
+110,89,32,Heart Attack Risk
+120,85,38,Heart Attack Risk
+76,95,14,Normal
+96,96,3,Normal
+96,96,0,Normal
+77,95,7,Normal
+60,95,8,Normal
+76,98,0,Normal
+48,86,22,Heart Attack Risk
+112,90,24,Heart Attack Risk
+66,96,3,Normal
+83,95,13,Normal
+47,87,34,Heart Attack Risk
+87,98,14,Normal
+130,89,29,Heart Attack Risk
+78,98,0,Normal
+62,98,13,Normal
+61,96,12,Normal
+51,86,30,Heart Attack Risk
+52,89,32,Heart Attack Risk
+60,98,7,Normal
+97,96,10,Normal
+138,85,32,Heart Attack Risk
+79,98,12,Normal
+114,87,24,Heart Attack Risk
+50,85,24,Heart Attack Risk
+91,95,3,Normal
+128,86,30,Heart Attack Risk
+94,99,8,Normal
+85,97,4,Normal
+83,95,2,Normal
+79,99,3,Normal
+47,90,32,Heart Attack Risk
+87,95,3,Normal
+71,97,12,Normal
+87,98,9,Normal
+96,98,13,Normal
+60,95,8,Normal
+83,96,5,Normal
+48,91,32,Heart Attack Risk
+66,98,3,Normal
+138,91,24,Heart Attack Risk
+52,86,21,Heart Attack Risk
+54,90,23,Heart Attack Risk
+53,91,37,Heart Attack Risk
+51,90,31,Heart Attack Risk
+82,99,10,Normal
+125,89,28,Heart Attack Risk
+48,86,21,Heart Attack Risk
+66,96,9,Normal
+91,97,14,Normal
+121,85,24,Heart Attack Risk
+54,91,30,Heart Attack Risk
+73,97,1,Normal
+49,91,38,Heart Attack Risk
+67,99,2,Normal
+64,96,0,Normal
+50,89,34,Heart Attack Risk
+46,89,30,Heart Attack Risk
+90,98,1,Normal
+78,96,4,Normal
+139,87,34,Heart Attack Risk
+51,88,27,Heart Attack Risk
+82,96,12,Normal
+78,97,5,Normal
+46,86,27,Heart Attack Risk
+52,91,30,Heart Attack Risk
+50,88,34,Heart Attack Risk
+48,86,31,Heart Attack Risk
+65,97,8,Normal
+47,88,29,Heart Attack Risk
+113,89,31,Heart Attack Risk
+60,95,7,Normal
+90,98,1,Normal
+64,99,1,Normal
+62,97,14,Normal
+82,95,2,Normal
+45,90,39,Heart Attack Risk
+52,87,21,Heart Attack Risk
+86,97,5,Normal
+72,98,5,Normal
+135,88,29,Heart Attack Risk
+51,87,38,Heart Attack Risk
+51,85,25,Heart Attack Risk
+50,91,27,Heart Attack Risk
+80,99,9,Normal
+95,96,12,Normal
+79,97,2,Normal
+89,97,3,Normal
+46,88,38,Heart Attack Risk
+99,96,14,Normal
+72,97,0,Normal
+117,87,34,Heart Attack Risk
+66,99,2,Normal
+113,88,30,Heart Attack Risk
+138,87,26,Heart Attack Risk
+64,96,4,Normal
+45,89,33,Heart Attack Risk
+95,99,12,Normal
+93,98,1,Normal
+60,99,10,Normal
+70,98,0,Normal
+68,99,10,Normal
+95,96,8,Normal
+61,96,2,Normal
+53,87,25,Heart Attack Risk
+115,91,31,Heart Attack Risk
+54,89,39,Heart Attack Risk
+51,85,30,Heart Attack Risk
+133,90,20,Heart Attack Risk
+97,96,10,Normal
+75,96,7,Normal
+96,95,0,Normal
+75,98,2,Normal
+94,96,13,Normal
+50,90,27,Heart Attack Risk
+128,91,21,Heart Attack Risk
+127,87,20,Heart Attack Risk
+89,97,11,Normal
+90,96,3,Normal
+129,89,37,Heart Attack Risk
+87,95,12,Normal
+50,87,32,Heart Attack Risk
+50,90,37,Heart Attack Risk
+46,85,29,Heart Attack Risk
+75,95,8,Normal
+74,95,3,Normal
+83,97,9,Normal
+66,97,3,Normal
+88,97,2,Normal
+84,96,7,Normal
+82,98,14,Normal
+119,90,35,Heart Attack Risk
+136,89,24,Heart Attack Risk
+114,90,22,Heart Attack Risk
+111,86,25,Heart Attack Risk
+84,97,4,Normal
+115,91,25,Heart Attack Risk
+70,98,4,Normal
+134,91,34,Heart Attack Risk
+47,91,39,Heart Attack Risk
+116,86,30,Heart Attack Risk
+110,88,28,Heart Attack Risk
+139,87,31,Heart Attack Risk
+110,88,34,Heart Attack Risk
+66,98,14,Normal
+81,99,13,Normal
+51,87,30,Heart Attack Risk
+49,88,22,Heart Attack Risk
+49,90,29,Heart Attack Risk
+50,85,34,Heart Attack Risk
+49,87,39,Heart Attack Risk
+131,91,23,Heart Attack Risk
+98,98,4,Normal
+128,86,22,Heart Attack Risk
+74,98,12,Normal
+131,86,28,Heart Attack Risk
+87,99,4,Normal
+90,96,2,Normal
+137,86,29,Heart Attack Risk
+126,89,37,Heart Attack Risk
+66,95,2,Normal
+118,90,30,Heart Attack Risk
+97,95,11,Normal
+45,89,39,Heart Attack Risk
+86,97,14,Normal
+78,95,5,Normal
+48,85,37,Heart Attack Risk
+118,90,37,Heart Attack Risk
+88,96,11,Normal
+94,98,8,Normal
+66,98,12,Normal
+97,97,12,Normal
+87,95,4,Normal
+51,90,34,Heart Attack Risk
+91,95,11,Normal
+72,95,10,Normal
+122,85,20,Heart Attack Risk
+50,91,34,Heart Attack Risk
+92,97,10,Normal
+52,88,25,Heart Attack Risk
+84,98,1,Normal
+78,98,9,Normal
+46,87,24,Heart Attack Risk
+76,98,8,Normal
+52,90,21,Heart Attack Risk
+69,98,0,Normal
+49,88,32,Heart Attack Risk
+52,90,23,Heart Attack Risk
+124,87,22,Heart Attack Risk
+49,90,37,Heart Attack Risk
+99,96,6,Normal
+126,89,33,Heart Attack Risk
+47,88,36,Heart Attack Risk
+63,97,0,Normal
+132,90,33,Heart Attack Risk
+133,86,32,Heart Attack Risk
+96,96,11,Normal
+129,88,39,Heart Attack Risk
+73,97,12,Normal
+67,99,9,Normal
+48,88,39,Heart Attack Risk
+120,86,36,Heart Attack Risk
+113,88,23,Heart Attack Risk
+52,88,33,Heart Attack Risk
+72,96,1,Normal
+52,88,37,Heart Attack Risk
+47,86,36,Heart Attack Risk
+112,87,28,Heart Attack Risk
+69,96,2,Normal
+48,86,32,Heart Attack Risk
+53,86,31,Heart Attack Risk
+88,95,9,Normal
+85,99,9,Normal
+48,89,21,Heart Attack Risk
+93,95,11,Normal
+71,96,9,Normal
+82,97,2,Normal
+63,99,4,Normal
+127,86,21,Heart Attack Risk
+119,91,31,Heart Attack Risk
+97,97,0,Normal
+45,87,23,Heart Attack Risk
+131,91,39,Heart Attack Risk
+116,86,38,Heart Attack Risk
+61,98,13,Normal
+74,96,3,Normal
+71,97,4,Normal
+125,89,36,Heart Attack Risk
+84,95,13,Normal
+65,99,8,Normal
+50,88,33,Heart Attack Risk
+46,89,21,Heart Attack Risk
+122,86,20,Heart Attack Risk
+82,95,11,Normal
+65,98,0,Normal
+83,96,4,Normal
+49,90,28,Heart Attack Risk
+52,85,30,Heart Attack Risk
+61,96,4,Normal
+77,97,6,Normal
+96,97,9,Normal
+135,85,26,Heart Attack Risk
+46,87,24,Heart Attack Risk
+45,89,32,Heart Attack Risk
+53,91,26,Heart Attack Risk
+98,97,5,Normal
+48,86,28,Heart Attack Risk
+126,86,34,Heart Attack Risk
+85,99,0,Normal
+49,85,27,Heart Attack Risk
+87,97,7,Normal
+50,89,37,Heart Attack Risk
+90,98,6,Normal
+127,86,28,Heart Attack Risk
+117,88,39,Heart Attack Risk
+124,91,29,Heart Attack Risk
+76,95,9,Normal
+87,96,13,Normal
+115,91,39,Heart Attack Risk
+68,96,8,Normal
+83,96,9,Normal
+88,98,4,Normal
+85,98,9,Normal
+52,89,21,Heart Attack Risk
+127,86,25,Heart Attack Risk
+53,91,20,Heart Attack Risk
+47,88,23,Heart Attack Risk
+70,97,14,Normal
+91,95,6,Normal
+76,97,12,Normal
+126,91,27,Heart Attack Risk
+75,98,0,Normal
+120,89,32,Heart Attack Risk
+68,97,0,Normal
+51,87,34,Heart Attack Risk
+79,98,8,Normal
+82,98,9,Normal
+51,91,37,Heart Attack Risk
+79,98,12,Normal
+49,87,25,Heart Attack Risk
+64,98,6,Normal
+126,89,33,Heart Attack Risk
+75,99,4,Normal
+75,98,6,Normal
+78,96,2,Normal
+94,96,1,Normal
+60,95,3,Normal
+60,97,14,Normal
+47,88,21,Heart Attack Risk
+76,98,13,Normal
+111,88,31,Heart Attack Risk
+131,85,27,Heart Attack Risk
+110,90,20,Heart Attack Risk
+69,96,2,Normal
+65,95,3,Normal
+130,86,32,Heart Attack Risk
+129,85,35,Heart Attack Risk
+61,98,1,Normal
+121,86,33,Heart Attack Risk
+78,98,1,Normal
+65,96,6,Normal
+65,97,13,Normal
+88,99,4,Normal
+60,99,14,Normal
+50,90,35,Heart Attack Risk
+66,98,11,Normal
+52,89,26,Heart Attack Risk
+130,86,35,Heart Attack Risk
+67,96,0,Normal
+61,95,9,Normal
+73,96,9,Normal
+84,99,11,Normal
+45,86,37,Heart Attack Risk
+83,97,5,Normal
+110,86,29,Heart Attack Risk
+128,89,22,Heart Attack Risk
+116,90,24,Heart Attack Risk
+48,88,22,Heart Attack Risk
+93,96,13,Normal
+63,98,14,Normal
+49,87,37,Heart Attack Risk
+63,97,4,Normal
+112,91,20,Heart Attack Risk
+66,98,2,Normal
+90,95,0,Normal
+47,86,23,Heart Attack Risk
+89,98,9,Normal
+49,88,34,Heart Attack Risk
+90,98,7,Normal
+133,89,29,Heart Attack Risk
+129,87,21,Heart Attack Risk
+133,88,35,Heart Attack Risk
+77,99,12,Normal
+88,98,8,Normal
+61,97,4,Normal
+52,85,23,Heart Attack Risk
+84,96,13,Normal
+54,91,32,Heart Attack Risk
+77,99,14,Normal
+72,95,6,Normal
+76,95,14,Normal
+72,95,1,Normal
+67,97,13,Normal
+65,99,13,Normal
+51,90,36,Heart Attack Risk
+124,87,31,Heart Attack Risk
+90,99,13,Normal
+46,90,25,Heart Attack Risk
+123,87,23,Heart Attack Risk
+71,96,13,Normal
+54,86,34,Heart Attack Risk
+83,99,13,Normal
+91,99,2,Normal
+54,91,24,Heart Attack Risk
+112,85,33,Heart Attack Risk
+45,86,31,Heart Attack Risk
+78,96,8,Normal
+67,97,13,Normal
+67,95,10,Normal
+139,86,35,Heart Attack Risk
+45,87,26,Heart Attack Risk
+52,91,32,Heart Attack Risk
+85,95,11,Normal
+124,87,30,Heart Attack Risk
+86,97,13,Normal
+78,95,2,Normal
+135,89,22,Heart Attack Risk
+73,98,13,Normal
+132,88,34,Heart Attack Risk
+75,97,1,Normal
+68,98,6,Normal
+98,99,1,Normal
+119,90,28,Heart Attack Risk
+130,88,23,Heart Attack Risk
+46,86,20,Heart Attack Risk
+80,96,13,Normal
+81,99,5,Normal
+87,99,9,Normal
+123,90,34,Heart Attack Risk
+47,88,28,Heart Attack Risk
+128,91,20,Heart Attack Risk
+51,88,35,Heart Attack Risk
+47,89,37,Heart Attack Risk
+45,90,24,Heart Attack Risk
+62,95,11,Normal
+116,88,21,Heart Attack Risk
+46,91,29,Heart Attack Risk
+123,88,38,Heart Attack Risk
+121,87,20,Heart Attack Risk
+93,95,7,Normal
+131,89,39,Heart Attack Risk
+119,88,25,Heart Attack Risk
+132,86,34,Heart Attack Risk
+96,97,8,Normal
+76,99,2,Normal
+120,88,34,Heart Attack Risk
+91,98,1,Normal
+90,97,7,Normal
+50,87,23,Heart Attack Risk
+63,98,11,Normal
+78,98,1,Normal
+68,96,3,Normal
+80,96,12,Normal
+118,86,25,Heart Attack Risk
+87,99,1,Normal
+46,89,39,Heart Attack Risk
+120,91,32,Heart Attack Risk
+96,99,4,Normal
+138,90,21,Heart Attack Risk
+46,90,36,Heart Attack Risk
+48,86,29,Heart Attack Risk
+65,97,8,Normal
+61,99,11,Normal
+63,96,12,Normal
+60,95,1,Normal
+127,87,25,Heart Attack Risk
+110,85,32,Heart Attack Risk
+67,96,4,Normal
+48,85,25,Heart Attack Risk
+98,96,12,Normal
+112,86,23,Heart Attack Risk
+131,86,26,Heart Attack Risk
+47,86,22,Heart Attack Risk
+128,91,22,Heart Attack Risk
+61,99,8,Normal
+85,98,10,Normal
+112,89,31,Heart Attack Risk
+82,96,12,Normal
+46,85,26,Heart Attack Risk
+134,85,35,Heart Attack Risk
+76,98,7,Normal
+73,99,6,Normal
+135,91,39,Heart Attack Risk
+51,85,35,Heart Attack Risk
+127,85,36,Heart Attack Risk
+125,85,39,Heart Attack Risk
+45,88,26,Heart Attack Risk
+63,99,9,Normal
+51,91,22,Heart Attack Risk
+99,96,11,Normal
+52,85,37,Heart Attack Risk
+98,95,0,Normal
+110,90,23,Heart Attack Risk
+92,99,2,Normal
+69,99,3,Normal
+73,96,3,Normal
+52,90,30,Heart Attack Risk
+136,91,23,Heart Attack Risk
+76,99,11,Normal
+54,89,34,Heart Attack Risk
+130,90,36,Heart Attack Risk
+73,95,1,Normal
+62,95,14,Normal
+78,97,3,Normal
+137,90,37,Heart Attack Risk
+49,85,35,Heart Attack Risk
+116,89,34,Heart Attack Risk
+48,86,35,Heart Attack Risk
+120,89,36,Heart Attack Risk
+83,95,2,Normal
+89,95,10,Normal
+77,97,4,Normal
+128,87,21,Heart Attack Risk
+128,90,30,Heart Attack Risk
+65,96,10,Normal
+63,95,12,Normal
+63,99,2,Normal
+45,86,27,Heart Attack Risk
+110,87,36,Heart Attack Risk
+126,87,32,Heart Attack Risk
+82,97,10,Normal
+49,88,29,Heart Attack Risk
+136,85,29,Heart Attack Risk
+114,86,33,Heart Attack Risk
+81,98,3,Normal
+137,85,24,Heart Attack Risk
+92,98,0,Normal
+49,90,38,Heart Attack Risk
+128,90,36,Heart Attack Risk
+122,91,37,Heart Attack Risk
+92,99,8,Normal
+82,95,1,Normal
+80,99,6,Normal
+137,91,31,Heart Attack Risk
+123,91,29,Heart Attack Risk
+95,96,3,Normal
+48,87,23,Heart Attack Risk
+96,98,1,Normal
+48,89,34,Heart Attack Risk
+50,89,37,Heart Attack Risk
+136,86,21,Heart Attack Risk
+87,99,14,Normal
+49,85,32,Heart Attack Risk
+53,91,38,Heart Attack Risk
+53,91,28,Heart Attack Risk
+49,87,30,Heart Attack Risk
+74,98,10,Normal
+51,85,37,Heart Attack Risk
+68,99,8,Normal
+139,87,27,Heart Attack Risk
+87,98,10,Normal
+82,99,6,Normal
+132,86,36,Heart Attack Risk
+128,87,36,Heart Attack Risk
+86,99,6,Normal
+95,98,13,Normal
+60,99,12,Normal
+89,98,4,Normal
+76,97,4,Normal
+51,88,32,Heart Attack Risk
+62,96,10,Normal
+47,90,22,Heart Attack Risk
+99,95,11,Normal
+72,96,8,Normal
+77,97,10,Normal
+89,95,11,Normal
+116,91,23,Heart Attack Risk
+78,95,8,Normal
+126,91,27,Heart Attack Risk
+86,97,13,Normal
+99,98,7,Normal
+97,96,14,Normal
+94,96,0,Normal
+135,87,25,Heart Attack Risk
+128,86,25,Heart Attack Risk
+50,88,28,Heart Attack Risk
+111,89,23,Heart Attack Risk
+51,91,28,Heart Attack Risk
+121,88,32,Heart Attack Risk
+83,97,2,Normal
+131,91,25,Heart Attack Risk
+61,97,2,Normal
+46,88,33,Heart Attack Risk
+114,89,28,Heart Attack Risk
+93,97,14,Normal
+73,96,12,Normal
+91,95,9,Normal
+46,85,39,Heart Attack Risk
+98,99,9,Normal
+137,91,22,Heart Attack Risk
+124,86,32,Heart Attack Risk
+79,99,2,Normal
+51,86,30,Heart Attack Risk
+116,88,27,Heart Attack Risk
+88,98,8,Normal
+128,90,21,Heart Attack Risk
+82,98,4,Normal
+69,97,8,Normal
+72,97,13,Normal
+49,89,37,Heart Attack Risk
+69,96,13,Normal
+48,88,25,Heart Attack Risk
+113,89,23,Heart Attack Risk
+126,85,29,Heart Attack Risk
+89,95,13,Normal
+47,91,20,Heart Attack Risk
+47,87,29,Heart Attack Risk
+127,86,23,Heart Attack Risk
+47,89,24,Heart Attack Risk
+94,97,11,Normal
+80,98,4,Normal
+90,95,11,Normal
+85,99,12,Normal
+94,97,1,Normal
+68,99,1,Normal
+114,85,25,Heart Attack Risk
+120,90,34,Heart Attack Risk
+90,96,8,Normal
+47,90,30,Heart Attack Risk
+53,86,23,Heart Attack Risk
+52,85,36,Heart Attack Risk
+75,98,7,Normal
+117,88,34,Heart Attack Risk
+86,96,2,Normal
+126,85,25,Heart Attack Risk
+52,89,23,Heart Attack Risk
+99,95,12,Normal
+129,87,26,Heart Attack Risk
+93,98,7,Normal
+96,99,5,Normal
+54,85,35,Heart Attack Risk
+46,85,29,Heart Attack Risk
+138,86,32,Heart Attack Risk
+51,88,23,Heart Attack Risk
+69,96,7,Normal
+60,96,10,Normal
+128,91,38,Heart Attack Risk
+134,91,34,Heart Attack Risk
+137,85,24,Heart Attack Risk
+125,89,39,Heart Attack Risk
+118,86,35,Heart Attack Risk
+94,96,10,Normal
+82,98,1,Normal
+121,85,30,Heart Attack Risk
+60,95,12,Normal
+46,89,20,Heart Attack Risk
+48,85,26,Heart Attack Risk
+125,90,33,Heart Attack Risk
+63,99,12,Normal
+66,95,11,Normal
+67,99,9,Normal
+83,96,7,Normal
+113,89,21,Heart Attack Risk
+137,85,36,Heart Attack Risk
+52,90,26,Heart Attack Risk
+70,95,11,Normal
+133,90,29,Heart Attack Risk
+92,95,13,Normal
+71,96,3,Normal
+71,96,7,Normal
+66,97,12,Normal
+119,90,35,Heart Attack Risk
+45,89,22,Heart Attack Risk
+72,97,3,Normal
+99,96,5,Normal
+84,95,3,Normal
+51,85,29,Heart Attack Risk
+70,95,1,Normal
+53,90,35,Heart Attack Risk
+112,85,28,Heart Attack Risk
+46,88,36,Heart Attack Risk
+64,97,4,Normal
+60,97,4,Normal
+46,88,38,Heart Attack Risk
+53,86,37,Heart Attack Risk
+83,99,2,Normal
+64,97,10,Normal
+52,85,28,Heart Attack Risk
+51,85,31,Heart Attack Risk
+94,99,8,Normal
+85,95,5,Normal
+48,89,37,Heart Attack Risk
+62,98,13,Normal
+139,89,38,Heart Attack Risk
+76,99,1,Normal
+78,99,4,Normal
+46,89,29,Heart Attack Risk
+64,95,10,Normal
+64,98,7,Normal
+64,96,4,Normal
+66,99,6,Normal
+119,85,29,Heart Attack Risk
+85,98,1,Normal
+83,98,12,Normal
+50,89,31,Heart Attack Risk
+78,97,4,Normal
+98,95,10,Normal
+88,98,5,Normal
+91,97,10,Normal
+78,98,13,Normal
+60,96,11,Normal
+45,88,24,Heart Attack Risk
+85,95,3,Normal
+69,95,0,Normal
+47,86,32,Heart Attack Risk
+69,98,8,Normal
+60,99,6,Normal
+115,89,38,Heart Attack Risk
+85,95,14,Normal
+50,89,23,Heart Attack Risk
+92,97,9,Normal
+116,91,23,Heart Attack Risk
+137,89,22,Heart Attack Risk
+123,91,26,Heart Attack Risk
+118,89,28,Heart Attack Risk
+70,99,7,Normal
+92,97,6,Normal
+76,95,14,Normal
+76,97,0,Normal
+45,85,23,Heart Attack Risk
+111,86,38,Heart Attack Risk
+84,96,9,Normal
+77,98,8,Normal
+127,90,21,Heart Attack Risk
+61,96,0,Normal
+121,88,34,Heart Attack Risk
+53,86,23,Heart Attack Risk
+62,97,13,Normal
+113,86,23,Heart Attack Risk
+65,97,12,Normal
+54,85,23,Heart Attack Risk
+96,98,2,Normal
+78,98,12,Normal
+46,88,27,Heart Attack Risk
+45,90,29,Heart Attack Risk
+81,98,11,Normal
+64,98,5,Normal
+98,98,8,Normal
+129,89,32,Heart Attack Risk
+74,98,4,Normal
+51,89,30,Heart Attack Risk
+66,98,10,Normal
+88,98,5,Normal
+136,88,34,Heart Attack Risk
+82,99,2,Normal
+131,87,26,Heart Attack Risk
+94,96,11,Normal
+62,97,11,Normal
+85,96,12,Normal
+50,85,24,Heart Attack Risk
+89,95,8,Normal
+78,97,7,Normal
+88,97,11,Normal
+53,91,32,Heart Attack Risk
+50,86,25,Heart Attack Risk
+128,89,21,Heart Attack Risk
+137,88,37,Heart Attack Risk
+47,90,27,Heart Attack Risk
+50,85,24,Heart Attack Risk
+75,96,3,Normal
+75,95,14,Normal
+51,87,20,Heart Attack Risk
+51,86,38,Heart Attack Risk
+78,97,12,Normal
+88,96,1,Normal
+86,99,9,Normal
+115,85,23,Heart Attack Risk
+96,99,2,Normal
+124,90,34,Heart Attack Risk
+48,85,31,Heart Attack Risk
+132,86,30,Heart Attack Risk
+111,86,29,Heart Attack Risk
+54,85,35,Heart Attack Risk
+91,99,12,Normal
+66,96,7,Normal
+83,98,3,Normal
+89,99,12,Normal
+63,95,8,Normal
+137,85,25,Heart Attack Risk
+83,98,11,Normal
+74,97,9,Normal
+118,87,37,Heart Attack Risk
+137,89,21,Heart Attack Risk
+92,98,9,Normal
+66,98,8,Normal
+52,91,28,Heart Attack Risk
+50,91,22,Heart Attack Risk
+126,88,37,Heart Attack Risk
+80,97,12,Normal
+54,86,22,Heart Attack Risk
+48,85,36,Heart Attack Risk
+51,85,39,Heart Attack Risk
+110,90,37,Heart Attack Risk
+79,99,7,Normal
+87,95,9,Normal
+85,98,0,Normal
+124,85,36,Heart Attack Risk
+66,95,11,Normal
+68,97,5,Normal
+85,95,2,Normal
+45,90,21,Heart Attack Risk
+53,87,31,Heart Attack Risk
+115,90,27,Heart Attack Risk
+96,98,9,Normal
+71,96,10,Normal
+48,87,33,Heart Attack Risk
+61,97,6,Normal
+69,96,2,Normal
+84,97,10,Normal
+91,96,11,Normal
+70,98,13,Normal
+122,85,38,Heart Attack Risk
+54,88,32,Heart Attack Risk
+63,95,7,Normal
+119,89,24,Heart Attack Risk
+48,86,26,Heart Attack Risk
+48,88,22,Heart Attack Risk
+52,86,29,Heart Attack Risk
+117,89,30,Heart Attack Risk
+48,87,28,Heart Attack Risk
+61,96,11,Normal
+74,97,5,Normal
+115,86,27,Heart Attack Risk
+124,91,39,Heart Attack Risk
+136,87,39,Heart Attack Risk
+77,98,7,Normal
+128,88,24,Heart Attack Risk
+52,89,38,Heart Attack Risk
+120,91,32,Heart Attack Risk
+54,91,38,Heart Attack Risk
+52,91,34,Heart Attack Risk
+47,87,33,Heart Attack Risk
+50,88,24,Heart Attack Risk
+91,95,7,Normal
+87,96,4,Normal
+92,95,7,Normal
+85,99,3,Normal
+54,89,38,Heart Attack Risk
+75,95,1,Normal
+85,98,11,Normal
+135,87,34,Heart Attack Risk
+54,90,38,Heart Attack Risk
+52,85,22,Heart Attack Risk
+50,90,27,Heart Attack Risk
+136,88,21,Heart Attack Risk
+84,97,1,Normal
+52,85,27,Heart Attack Risk
+88,99,1,Normal
+66,96,10,Normal
+83,97,10,Normal
+74,95,11,Normal
+67,95,14,Normal
+64,95,5,Normal
+45,86,23,Heart Attack Risk
+88,98,14,Normal
+127,88,32,Heart Attack Risk
+65,95,12,Normal
+53,86,32,Heart Attack Risk
+123,87,29,Heart Attack Risk
+60,99,3,Normal
+134,85,27,Heart Attack Risk
+78,98,9,Normal
+98,99,11,Normal
+82,97,10,Normal
+74,95,2,Normal
+90,96,6,Normal
+79,95,3,Normal
+135,88,23,Heart Attack Risk
+64,96,13,Normal
+48,89,37,Heart Attack Risk
+52,89,23,Heart Attack Risk
+130,90,35,Heart Attack Risk
+72,98,7,Normal
+73,97,9,Normal
+45,87,27,Heart Attack Risk
+54,89,25,Heart Attack Risk
+121,88,27,Heart Attack Risk
+83,95,6,Normal
+46,89,25,Heart Attack Risk
+52,85,27,Heart Attack Risk
+70,95,9,Normal
+64,96,6,Normal
+50,87,32,Heart Attack Risk
+115,91,37,Heart Attack Risk
+78,96,10,Normal
+53,87,22,Heart Attack Risk
+122,89,36,Heart Attack Risk
+76,98,11,Normal
+62,97,8,Normal
+60,97,14,Normal
+61,99,8,Normal
+95,97,11,Normal
+52,86,24,Heart Attack Risk
+71,98,4,Normal
+86,96,6,Normal
+63,97,3,Normal
+89,99,5,Normal
+92,99,10,Normal
+45,90,24,Heart Attack Risk
+52,88,35,Heart Attack Risk
+47,86,27,Heart Attack Risk
+124,91,34,Heart Attack Risk
+53,88,35,Heart Attack Risk
+46,89,23,Heart Attack Risk
+97,98,4,Normal
+118,89,28,Heart Attack Risk
+87,99,8,Normal
+117,86,31,Heart Attack Risk
+96,98,2,Normal
+67,97,13,Normal
+72,95,2,Normal
+125,85,20,Heart Attack Risk
+60,96,11,Normal
+46,87,21,Heart Attack Risk
+68,95,2,Normal
+53,85,31,Heart Attack Risk
+126,88,20,Heart Attack Risk
+50,87,22,Heart Attack Risk
+91,99,10,Normal
+69,96,8,Normal
+90,97,11,Normal
+128,89,26,Heart Attack Risk
+68,95,7,Normal
+72,96,9,Normal
+76,99,13,Normal
+98,96,12,Normal
+95,95,4,Normal
+119,88,28,Heart Attack Risk
+54,85,37,Heart Attack Risk
+139,86,31,Heart Attack Risk
+78,95,0,Normal
+110,89,28,Heart Attack Risk
+134,86,29,Heart Attack Risk
+71,98,12,Normal
+62,99,2,Normal
+136,88,34,Heart Attack Risk
+49,90,33,Heart Attack Risk
+110,85,36,Heart Attack Risk
+50,86,37,Heart Attack Risk
+96,96,3,Normal
+54,88,39,Heart Attack Risk
+75,96,0,Normal
+89,98,6,Normal
+118,85,28,Heart Attack Risk
+78,99,11,Normal
+94,99,4,Normal
+99,99,9,Normal
+133,85,25,Heart Attack Risk
+46,89,24,Heart Attack Risk
+65,98,11,Normal
+52,85,37,Heart Attack Risk
+51,90,32,Heart Attack Risk
+97,96,6,Normal
+67,95,0,Normal
+93,99,5,Normal
+48,87,34,Heart Attack Risk
+78,98,2,Normal
+77,99,13,Normal
+79,99,9,Normal
+97,96,7,Normal
+52,86,38,Heart Attack Risk
+74,95,13,Normal
+90,97,11,Normal
+72,98,4,Normal
+45,85,39,Heart Attack Risk
+84,95,11,Normal
+84,95,12,Normal
+78,98,6,Normal
+76,98,6,Normal
+72,96,10,Normal
+99,99,1,Normal
+53,89,35,Heart Attack Risk
+90,95,8,Normal
+52,85,38,Heart Attack Risk
+90,97,2,Normal
+113,90,22,Heart Attack Risk
+96,99,2,Normal
+49,89,22,Heart Attack Risk
+79,98,14,Normal
+87,99,5,Normal
+47,89,20,Heart Attack Risk
+69,96,1,Normal
+88,96,0,Normal
+128,89,39,Heart Attack Risk
+67,96,13,Normal
+138,89,35,Heart Attack Risk
+54,89,21,Heart Attack Risk
+63,98,1,Normal
+121,90,22,Heart Attack Risk
+60,99,8,Normal
+62,95,3,Normal
+65,99,3,Normal
+79,98,10,Normal
+98,98,3,Normal
+124,85,24,Heart Attack Risk
+99,97,3,Normal
+48,88,21,Heart Attack Risk
+115,89,37,Heart Attack Risk
+47,90,25,Heart Attack Risk
+69,96,8,Normal
+48,87,32,Heart Attack Risk
+131,89,21,Heart Attack Risk
+54,88,27,Heart Attack Risk
+92,97,10,Normal
+123,91,22,Heart Attack Risk
+76,96,4,Normal
+82,96,1,Normal
+66,98,12,Normal
+98,98,13,Normal
+64,95,10,Normal
+76,95,2,Normal
+60,97,4,Normal
+135,85,39,Heart Attack Risk
+111,85,29,Heart Attack Risk
+46,87,39,Heart Attack Risk
+83,95,9,Normal
+45,88,29,Heart Attack Risk
+65,99,9,Normal
+72,95,6,Normal
+115,91,36,Heart Attack Risk
+71,99,5,Normal
+47,90,37,Heart Attack Risk
+45,86,29,Heart Attack Risk
+76,96,7,Normal
+48,89,33,Heart Attack Risk
+113,85,38,Heart Attack Risk
+136,89,32,Heart Attack Risk
+93,97,8,Normal
+132,90,25,Heart Attack Risk
+52,88,21,Heart Attack Risk
+71,97,7,Normal
+52,88,29,Heart Attack Risk
+51,85,33,Heart Attack Risk
+51,88,24,Heart Attack Risk
+117,87,31,Heart Attack Risk
+49,91,39,Heart Attack Risk
+130,87,34,Heart Attack Risk
+92,96,0,Normal
+80,99,6,Normal
+90,97,0,Normal
+95,99,6,Normal
+54,87,27,Heart Attack Risk
+139,86,38,Heart Attack Risk
+110,86,32,Heart Attack Risk
+81,97,5,Normal
+47,85,20,Heart Attack Risk
+54,88,37,Heart Attack Risk
+112,88,25,Heart Attack Risk
+45,89,35,Heart Attack Risk
+114,88,38,Heart Attack Risk
+86,95,7,Normal
+70,97,9,Normal
+71,95,5,Normal
+64,97,8,Normal
+112,85,28,Heart Attack Risk
+136,86,31,Heart Attack Risk
+48,89,39,Heart Attack Risk
+50,86,38,Heart Attack Risk
+68,97,12,Normal
+117,85,36,Heart Attack Risk
+85,97,7,Normal
+133,90,30,Heart Attack Risk
+52,91,26,Heart Attack Risk
+63,98,5,Normal
+111,91,21,Heart Attack Risk
+98,96,13,Normal
+84,96,6,Normal
+54,91,32,Heart Attack Risk
+82,97,9,Normal
+96,95,7,Normal
+78,99,11,Normal
+54,87,35,Heart Attack Risk
+64,99,13,Normal
+113,91,20,Heart Attack Risk
+48,88,31,Heart Attack Risk
+65,95,2,Normal
+67,99,12,Normal
+75,98,12,Normal
+64,99,4,Normal
+76,97,8,Normal
+112,88,21,Heart Attack Risk
+77,96,2,Normal
+89,95,13,Normal
+82,97,4,Normal
+123,88,35,Heart Attack Risk
+111,89,25,Heart Attack Risk
+132,85,23,Heart Attack Risk
+52,88,25,Heart Attack Risk
+110,88,36,Heart Attack Risk
+65,96,2,Normal
+113,86,25,Heart Attack Risk
+46,88,21,Heart Attack Risk
+66,96,6,Normal
+134,86,35,Heart Attack Risk
+45,88,21,Heart Attack Risk
+52,88,28,Heart Attack Risk
+68,98,14,Normal
+115,91,30,Heart Attack Risk
+61,95,14,Normal
+86,99,0,Normal
+47,88,21,Heart Attack Risk
+70,96,1,Normal
+81,96,14,Normal
+48,85,32,Heart Attack Risk
+89,96,11,Normal
+112,89,33,Heart Attack Risk
+48,89,37,Heart Attack Risk
+90,96,5,Normal
+97,98,4,Normal
+46,89,29,Heart Attack Risk
+53,91,23,Heart Attack Risk
+61,95,10,Normal
+49,88,20,Heart Attack Risk
+51,90,37,Heart Attack Risk
+80,95,5,Normal
+84,96,6,Normal
+115,87,20,Heart Attack Risk
+81,96,9,Normal
+93,99,7,Normal
+67,97,11,Normal
+86,95,7,Normal
+79,95,13,Normal
+94,97,12,Normal
+68,95,11,Normal
+97,96,1,Normal
+88,95,12,Normal
+50,88,22,Heart Attack Risk
+45,86,32,Heart Attack Risk
+70,99,10,Normal
+51,85,28,Heart Attack Risk
+72,99,0,Normal
+89,97,0,Normal
+126,88,34,Heart Attack Risk
+61,99,12,Normal
+46,85,38,Heart Attack Risk
+68,99,5,Normal
+49,88,36,Heart Attack Risk
+73,97,0,Normal
+116,91,37,Heart Attack Risk
+68,99,12,Normal
+45,90,25,Heart Attack Risk
+112,90,39,Heart Attack Risk
+71,97,2,Normal
+54,88,27,Heart Attack Risk
+63,97,12,Normal
+111,90,33,Heart Attack Risk
+51,87,31,Heart Attack Risk
+45,86,20,Heart Attack Risk
+69,98,1,Normal
+54,89,20,Heart Attack Risk
+82,98,10,Normal
+136,87,34,Heart Attack Risk
+77,96,6,Normal
+124,91,34,Heart Attack Risk
+92,96,7,Normal
+111,86,35,Heart Attack Risk
+135,91,37,Heart Attack Risk
+74,96,8,Normal
+53,89,31,Heart Attack Risk
+86,97,13,Normal
+92,99,3,Normal
+86,95,14,Normal
+84,95,4,Normal
+49,86,39,Heart Attack Risk
+86,98,6,Normal
+53,90,26,Heart Attack Risk
+70,95,7,Normal
+86,99,12,Normal
+137,88,35,Heart Attack Risk
+48,86,36,Heart Attack Risk
+77,99,13,Normal
+94,98,9,Normal
+54,89,23,Heart Attack Risk
+50,86,27,Heart Attack Risk
+117,88,24,Heart Attack Risk
+68,95,9,Normal
+50,90,33,Heart Attack Risk
+74,97,6,Normal
+98,96,14,Normal
+128,87,34,Heart Attack Risk
+131,90,26,Heart Attack Risk
+83,97,5,Normal
+82,96,11,Normal
+60,98,14,Normal
+114,90,36,Heart Attack Risk
+63,97,11,Normal
+91,99,5,Normal
+52,87,26,Heart Attack Risk
+136,89,28,Heart Attack Risk
+98,95,4,Normal
+48,89,38,Heart Attack Risk
+48,89,39,Heart Attack Risk
+49,85,38,Heart Attack Risk
+64,95,10,Normal
+113,85,32,Heart Attack Risk
+45,88,38,Heart Attack Risk
+111,85,32,Heart Attack Risk
+92,95,11,Normal
+93,98,0,Normal
+63,98,6,Normal
+135,85,33,Heart Attack Risk
+92,95,7,Normal
+51,87,39,Heart Attack Risk
+82,99,0,Normal
+49,91,22,Heart Attack Risk
+65,97,5,Normal
+80,97,5,Normal
+61,98,13,Normal
+71,97,10,Normal
+124,88,30,Heart Attack Risk
+134,90,29,Heart Attack Risk
+84,99,5,Normal
+47,86,28,Heart Attack Risk
+136,90,37,Heart Attack Risk
+85,97,6,Normal
+75,98,11,Normal
+84,95,5,Normal
+132,91,24,Heart Attack Risk
+46,91,20,Heart Attack Risk
+53,85,20,Heart Attack Risk
+115,86,28,Heart Attack Risk
+54,88,35,Heart Attack Risk
+83,95,3,Normal
+116,89,33,Heart Attack Risk
+76,95,8,Normal
+85,98,9,Normal
+111,90,38,Heart Attack Risk
+99,97,14,Normal
+48,90,35,Heart Attack Risk
+46,90,37,Heart Attack Risk
+49,88,25,Heart Attack Risk
+134,86,29,Heart Attack Risk
+83,98,1,Normal
+118,85,32,Heart Attack Risk
+90,98,12,Normal
+52,89,24,Heart Attack Risk
+81,99,13,Normal
+81,97,1,Normal
+80,98,1,Normal
+49,88,24,Heart Attack Risk
+88,96,1,Normal
+74,96,3,Normal
+138,88,22,Heart Attack Risk
+95,99,12,Normal
+49,91,39,Heart Attack Risk
+54,86,29,Heart Attack Risk
+54,86,23,Heart Attack Risk
+51,85,23,Heart Attack Risk
+67,98,14,Normal
+54,89,27,Heart Attack Risk
+49,88,35,Heart Attack Risk
+89,95,3,Normal
+53,89,23,Heart Attack Risk
+45,89,29,Heart Attack Risk
+113,88,39,Heart Attack Risk
+70,99,2,Normal
+130,85,23,Heart Attack Risk
+61,98,6,Normal
+76,98,14,Normal
+85,97,13,Normal
+90,98,2,Normal
+89,96,5,Normal
+82,95,0,Normal
+135,87,28,Heart Attack Risk
+46,89,27,Heart Attack Risk
+119,88,20,Heart Attack Risk
+121,86,23,Heart Attack Risk
+63,95,8,Normal
+45,91,34,Heart Attack Risk
+128,89,34,Heart Attack Risk
+74,99,0,Normal
+62,95,14,Normal
+52,91,26,Heart Attack Risk
+136,91,29,Heart Attack Risk
+72,95,8,Normal
+124,90,39,Heart Attack Risk
+135,91,32,Heart Attack Risk
+63,96,9,Normal
+97,98,1,Normal
+52,91,39,Heart Attack Risk
+50,88,21,Heart Attack Risk
+67,98,11,Normal
+72,96,3,Normal
+88,98,2,Normal
+79,99,12,Normal
+79,97,11,Normal
+75,95,0,Normal
+80,99,8,Normal
+76,99,12,Normal
+45,90,21,Heart Attack Risk
+133,87,36,Heart Attack Risk
+89,97,13,Normal
+63,97,9,Normal
+54,85,36,Heart Attack Risk
+88,99,9,Normal
+98,95,10,Normal
+48,85,31,Heart Attack Risk
+86,98,9,Normal
+78,99,5,Normal
+125,89,24,Heart Attack Risk
+69,96,0,Normal
+98,99,11,Normal
+90,96,9,Normal
+77,97,8,Normal
+81,96,11,Normal
+77,99,7,Normal
+97,99,12,Normal
+66,97,12,Normal
+88,95,2,Normal
+50,89,20,Heart Attack Risk
+50,89,38,Heart Attack Risk
+95,97,5,Normal
+81,95,14,Normal
+60,99,13,Normal
+52,90,37,Heart Attack Risk
+130,88,37,Heart Attack Risk
+129,89,32,Heart Attack Risk
+84,96,5,Normal
+50,91,34,Heart Attack Risk
+110,87,30,Heart Attack Risk
+52,87,21,Heart Attack Risk
+69,96,1,Normal
+98,97,5,Normal
+130,86,27,Heart Attack Risk
+92,99,13,Normal
+120,87,29,Heart Attack Risk
+60,96,13,Normal
+82,97,4,Normal
+132,86,34,Heart Attack Risk
+79,95,6,Normal
+125,85,22,Heart Attack Risk
+73,99,7,Normal
+51,90,36,Heart Attack Risk
+96,95,7,Normal
+87,97,7,Normal
+77,96,5,Normal
+45,87,30,Heart Attack Risk
+79,97,14,Normal
+79,97,2,Normal
+51,86,30,Heart Attack Risk
+135,88,39,Heart Attack Risk
+131,85,26,Heart Attack Risk
+135,86,34,Heart Attack Risk
+72,96,11,Normal
+115,89,36,Heart Attack Risk
+53,85,20,Heart Attack Risk
+116,86,22,Heart Attack Risk
+96,99,5,Normal
+53,86,39,Heart Attack Risk
+77,97,3,Normal
+87,95,12,Normal
+118,91,36,Heart Attack Risk
+127,91,35,Heart Attack Risk
+67,98,12,Normal
+52,88,36,Heart Attack Risk
+110,88,33,Heart Attack Risk
+75,99,13,Normal
+69,98,0,Normal
+45,88,20,Heart Attack Risk
+129,90,30,Heart Attack Risk
+67,96,3,Normal
+89,96,3,Normal
